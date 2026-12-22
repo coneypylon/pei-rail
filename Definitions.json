@@ -1,0 +1,64 @@
+{
+  "objects": [
+    {
+      "identifier": "beigecomputer/mv-abegweit",
+      "metadata": {
+        "name": "beigecomputer/mv-abegweit",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./mv-abegweit.prefab",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "beigecomputer/ferry-dock",
+      "metadata": {
+        "name": "beigecomputer/ferry-dock",
+        "description": "Ferry Dock based on PEI's old Borden dock",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./ferry-dock.prefab",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+        {
+      "identifier": "nboyko/peihorber",
+      "metadata": {
+        "name": "nboyko/peihorber",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Map",
+        "mapData": "./Map.json",
+        "terrainTileSets": [
+          "nboyko/peitest-terrain"
+        ]
+      }
+    },
+    {
+      "identifier": "nboyko/peitest-terrain",
+      "metadata": {
+        "name": "PEI Test Terrain",
+        "description": "Elevation tiles fetched from Mapterhorn.",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "TerrainTileSet",
+        "path": "Terrain",
+        "attribution": "Elevation: Mapterhorn (mapterhorn.com/attribution)"
+      }
+    }
+  ]
+}

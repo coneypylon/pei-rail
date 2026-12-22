@@ -1,0 +1,2908 @@
+{
+  "graph": {
+    "groups": {
+      "horber": {
+        "enabled": true,
+        "available": true
+      }
+    },
+    "nodes": {
+      "Nwq4m002b": {
+        "position":[-421.447,5.248,-445.929],
+        "rotation":[-0.4661,330.0476,-0.0762]
+      },
+      "Nwq4m0ly1": {
+        "position":[7266.312,42.337,7581.276],
+        "rotation":[0.069,355.9347,-0.7715]
+      },
+      "Nwq4m0sdd": {
+        "position":[13.128,7.529,215.251],
+        "rotation":[0.0,263.0852,0.0]
+      },
+      "Nwq4m0tog": {
+        "position":[10980.38,31.175,12260.3828],
+        "rotation":[0.0,81.3581,0.0]
+      },
+      "Nwq4m0xh7": {
+        "position":[-600.385,8.51,-247.671],
+        "rotation":[0.0,124.1338,0.0]
+      },
+      "Nwq4m0xsy": {
+        "position":[7268.48,42.308,7581.543],
+        "rotation":[0.2331,4.79,-0.6471]
+      },
+      "Nwq4m0xun": {
+        "position":[64.741,7.53,218.886],
+        "rotation":[0.0345,263.0858,0.0]
+      },
+      "Nwq4m1wxl": {
+        "position":[7307.392,42.722,7450.214],
+        "rotation":[-0.5838,325.8086,0.0]
+      },
+      "Nwq4m24g1": {
+        "position":[-130.129,6.492,216.902],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4m2j26": {
+        "position":[4527.202,40.908,3989.28],
+        "rotation":[-0.0129,54.8777,-0.0002]
+      },
+      "Nwq4m2lns": {
+        "position":[-183.669,1.7,-718.313],
+        "rotation":[0.0,136.4269,0.0]
+      },
+      "Nwq4m302a": {
+        "position":[4253.636,38.58,3789.709],
+        "rotation":[-0.3847,54.4637,-0.0001]
+      },
+      "Nwq4m33i7": {
+        "position":[-324.847,3.484,-575.793],
+        "rotation":[-0.6285,315.2354,-0.0199]
+      },
+      "Nwq4m3525": {
+        "position":[-220.586,1.7,-673.902],
+        "rotation":[0.0,136.4269,0.0]
+      },
+      "Nwq4m35y2": {
+        "position":[8636.039,40.168,9960.762],
+        "rotation":[0.0,210.7379,0.0]
+      },
+      "Nwq4m375l": {
+        "position":[40.225,7.529,215.696],
+        "rotation":[0.0,263.0852,0.0]
+      },
+      "Nwq4m3o6m": {
+        "position":[-66.315,7.082,220.021],
+        "rotation":[0.5564,277.8311,0.0]
+      },
+      "Nwq4m496y": {
+        "position":[-560.115,7.546,-157.904],
+        "rotation":[-0.7989,215.869,0.2599]
+      },
+      "Nwq4m4d77": {
+        "position":[-493.833,7.581,-70.296],
+        "rotation":[-1.0514,27.0096,-0.0991]
+      },
+      "Nwq4m4g0b": {
+        "position":[11082.8984,31.175,12274.3047],
+        "rotation":[0.0,83.897,0.0]
+      },
+      "Nwq4m4n1r": {
+        "position":[11575.1719,35.378,12126.98],
+        "rotation":[0.0,289.9467,0.0]
+      },
+      "Nwq4m4no1": {
+        "position":[-23.661,7.11,208.011],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4m4p3s": {
+        "position":[4486.337,40.847,3960.469],
+        "rotation":[-0.391,54.8484,-0.0004]
+      },
+      "Nwq4m4pw3": {
+        "position":[3567.264,22.861,1562.473],
+        "rotation":[-0.6004,14.4878,0.0]
+      },
+      "Nwq4m4udn": {
+        "position":[-59.572,6.899,207.208],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4m4xif": {
+        "position":[-470.831,8.235,-30.339],
+        "rotation":[-0.501,32.4106,-0.0796]
+      },
+      "Nwq4m5bts": {
+        "position":[-512.319,6.607,-113.852],
+        "rotation":[-1.2296,19.1157,0.0]
+      },
+      "Nwq4m5rtq": {
+        "position":[-159.68,6.32,218.573],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4m5tpv": {
+        "position":[234.751,7.529,230.913],
+        "rotation":[0.0,263.0852,0.0]
+      },
+      "Nwq4m623g": {
+        "position":[-357.503,4.854,-559.177],
+        "rotation":[0.0,146.4957,0.0]
+      },
+      "Nwq4m6dcg": {
+        "position":[-494.391,4.854,-317.195],
+        "rotation":[0.0,150.7443,0.0]
+      },
+      "Nwq4m7b7c": {
+        "position":[-279.516,5.601,195.034],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4m7cw1": {
+        "position":[177.637,7.579,230.658],
+        "rotation":[0.0,273.4093,0.0],
+        "flipSwitchStand": true
+      },
+      "Nwq4m7ei4": {
+        "position":[-262.097,2.362,-638.322],
+        "rotation":[-1.5025,314.9305,0.0035]
+      },
+      "Nwq4m7k7u": {
+        "position":[-9.779,7.178,206.248],
+        "rotation":[-0.3498,83.258,0.0001]
+      },
+      "Nwq4m7p8f": {
+        "position":[-474.282,8.347,-28.019],
+        "rotation":[-0.9146,29.1163,-0.1068]
+      },
+      "Nwq4m7qri": {
+        "position":[7268.113,42.193,7609.463],
+        "rotation":[0.3086,12.5255,-0.991]
+      },
+      "Nwq4m8c78": {
+        "position":[-464.456,4.854,-382.337],
+        "rotation":[0.0,151.8076,0.0]
+      },
+      "Nwq4m8jub": {
+        "position":[11128.5684,32.808,12205.042],
+        "rotation":[-0.6541,79.3445,0.0]
+      },
+      "Nwq4m8p0f": {
+        "position":[-427.966,4.646,-478.321],
+        "rotation":[0.0,160.3463,0.0]
+      },
+      "Nwq4m8vc3": {
+        "position":[-615.629,8.51,-224.523],
+        "rotation":[0.0,349.1339,0.0]
+      },
+      "Nwq4m9bgr": {
+        "position":[7577.731,36.303,8117.865],
+        "rotation":[0.0,216.5864,0.0]
+      },
+      "Nwq4m9ezo": {
+        "position":[-321.295,3.434,-572.471],
+        "rotation":[-0.8894,316.0538,-0.0568]
+      },
+      "Nwq4m9f5g": {
+        "position":[-486.523,7.846,-56.641],
+        "rotation":[-0.9146,29.1163,-0.1068]
+      },
+      "Nwq4m9g7w": {
+        "position":[116.42,7.529,233.509],
+        "rotation":[0.0,275.8665,0.0]
+      },
+      "Nwq4m9i47": {
+        "position":[-258.905,2.362,-635.578],
+        "rotation":[-1.6151,316.4367,-0.0314]
+      },
+      "Nwq4m9ixx": {
+        "position":[-511.008,7.02,-96.225],
+        "rotation":[-1.0236,35.8773,-0.2599]
+      },
+      "Nwq4m9lia": {
+        "position":[-173.374,6.25,221.487],
+        "rotation":[0.4503,264.5013,0.0036]
+      },
+      "Nwq4m9m5e": {
+        "position":[11635.9248,35.377,12111.8037],
+        "rotation":[0.1935,289.9467,0.0]
+      },
+      "Nwq4m9ssd": {
+        "position":[-193.65,6.122,219.395],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4m9vl8": {
+        "position":[4251.327,38.601,3793.851],
+        "rotation":[-0.3847,54.6144,0.0]
+      },
+      "Nwq4ma07y": {
+        "position":[4969.228,40.266,4298.751],
+        "rotation":[-0.4782,55.194,-0.0002]
+      },
+      "Nwq4ma9j2": {
+        "position":[7037.468,41.989,5764.339],
+        "rotation":[0.0,233.4018,0.0]
+      },
+      "Nwq4maz0l": {
+        "position":[7707.115,35.323,8371.374],
+        "rotation":[0.0,216.5864,0.0]
+      },
+      "Nwq4mbe21": {
+        "position":[-604.924,8.657,-213.905],
+        "rotation":[-0.7989,215.869,0.2599]
+      },
+      "Nwq4mbp3t": {
+        "position":[10778.11,30.407,11812.7979],
+        "rotation":[0.0,213.9959,0.0]
+      },
+      "Nwq4mbrhe": {
+        "position":[-11.97,7.529,220.791],
+        "rotation":[0.0,263.0852,0.0]
+      },
+      "Nwq4mc155": {
+        "position":[75.747,7.654,216.31],
+        "rotation":[-0.2046,83.2963,0.0]
+      },
+      "Nwq4mc4ye": {
+        "position":[161.651,7.492,226.296],
+        "rotation":[0.183,83.2434,0.0001]
+      },
+      "Nwq4mccrb": {
+        "position":[4930.188,39.716,4271.559],
+        "rotation":[-0.1597,55.0983,-0.0001]
+      },
+      "Nwq4mcdmj": {
+        "position":[-152.483,6.447,223.692],
+        "rotation":[0.4436,263.0852,0.0]
+      },
+      "Nwq4mcdss": {
+        "position":[-239.592,1.7,-661.143],
+        "rotation":[0.0,136.4269,0.0]
+      },
+      "Nwq4mcm9k": {
+        "position":[4680.613,40.861,4097.086],
+        "rotation":[0.0789,54.9633,0.0001]
+      },
+      "Nwq4mcoeq": {
+        "position":[7500.457,38.418,7306.776],
+        "rotation":[0.0,110.2019,0.0]
+      },
+      "Nwq4mcthy": {
+        "position":[3596.16,27.249,1826.628],
+        "rotation":[-0.4363,356.7654,0.0914]
+      },
+      "Nwq4md2qb": {
+        "position":[7868.155,33.576,8561.584],
+        "rotation":[0.0,216.5864,0.0]
+      },
+      "Nwq4md7aw": {
+        "position":[-95.286,6.863,196.02],
+        "rotation":[0.0,263.0852,0.0]
+      },
+      "Nwq4mdft3": {
+        "position":[-191.984,6.128,214.776],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4mdmks": {
+        "position":[32.983,7.445,211.286],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4mdp94": {
+        "position":[10353.5361,33.232,11357.0459],
+        "rotation":[0.0,227.5614,0.0]
+      },
+      "Nwq4mdr4z": {
+        "position":[7295.272,41.683,7667.681],
+        "rotation":[0.0,210.0181,0.0]
+      },
+      "Nwq4me1kj": {
+        "position":[7268.741,42.085,7557.314],
+        "rotation":[-1.5539,356.1582,-0.5109]
+      },
+      "Nwq4me6rm": {
+        "position":[-573.008,7.893,-181.967],
+        "rotation":[0.7376,35.8773,-0.2599]
+      },
+      "Nwq4me7be": {
+        "position":[12476.0215,39.421,11522.8027],
+        "rotation":[-0.4648,84.1776,0.0]
+      },
+      "Nwq4mefjm": {
+        "position":[57.835,7.527,215.656],
+        "rotation":[0.0141,271.6547,0.0149]
+      },
+      "Nwq4meiv4": {
+        "position":[190.31,7.528,225.523],
+        "rotation":[-0.114,83.0851,0.0]
+      },
+      "Nwq4mexna": {
+        "position":[-186.615,1.7,-721.6],
+        "rotation":[0.0,136.4269,0.0]
+      },
+      "Nwq4mezef": {
+        "position":[9124.853,40.168,10418.17],
+        "rotation":[0.0,237.791,0.0]
+      },
+      "Nwq4mezwq": {
+        "position":[11603.3262,35.198,12110.3516],
+        "rotation":[0.0,289.9467,0.0]
+      },
+      "Nwq4mf39t": {
+        "position":[-400.003,4.854,-492.157],
+        "rotation":[0.0,148.5641,0.0],
+        "flipSwitchStand": true
+      },
+      "Nwq4mfq75": {
+        "position":[-100.409,6.666,216.085],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4mg7lp": {
+        "position":[-323.621,8.167,132.113],
+        "rotation":[0.0,239.2131,0.0]
+      },
+      "Nwq4mg966": {
+        "position":[10946.7041,31.175,12177.62],
+        "rotation":[0.0,332.4383,0.0]
+      },
+      "Nwq4mga0n": {
+        "position":[11588.8926,35.377,12127.7148],
+        "rotation":[0.0,107.5338,0.0]
+      },
+      "Nwq4mgzlv": {
+        "position":[3408.718,45.588,3168.01],
+        "rotation":[-0.6535,49.949,0.0]
+      },
+      "Nwq4mh4md": {
+        "position":[7292.16,41.434,7673.247],
+        "rotation":[0.0,29.1758,-1.2751]
+      },
+      "Nwq4mhddb": {
+        "position":[-602.12,8.623,-215.998],
+        "rotation":[-0.7989,215.869,0.2599]
+      },
+      "Nwq4mhdis": {
+        "position":[12684.0693,39.801,11551.8945],
+        "rotation":[0.0,260.7139,0.0]
+      },
+      "Nwq4mhqv2": {
+        "position":[-482.784,4.894,-338.095],
+        "rotation":[0.3602,330.499,-0.0399]
+      },
+      "Nwq4mhrxs": {
+        "position":[-270.349,5.659,200.422],
+        "rotation":[-0.3382,83.2967,0.1663]
+      },
+      "Nwq4mhtjr": {
+        "position":[-459.572,8.461,-4.908],
+        "rotation":[0.0,213.0822,0.0]
+      },
+      "Nwq4mhu7b": {
+        "position":[11290.4131,34.037,12242.6348],
+        "rotation":[-0.9319,111.3552,0.0]
+      },
+      "Nwq4mi79q": {
+        "position":[-274.239,2.737,-626.155],
+        "rotation":[-0.4995,315.434,0.0026]
+      },
+      "Nwq4mircj": {
+        "position":[-374.53,4.554,-518.058],
+        "rotation":[-0.6358,322.6678,-0.129],
+        "flipSwitchStand": true
+      },
+      "Nwq4miukl": {
+        "position":[-222.712,5.949,215.98],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4mizh6": {
+        "position":[10941.0977,31.175,12252.959],
+        "rotation":[0.0,79.2162,0.0]
+      },
+      "Nwq4mj1ye": {
+        "position":[-391.677,4.83,-494.124],
+        "rotation":[-0.46,325.92,-0.1254]
+      },
+      "Nwq4mjbu1": {
+        "position":[-625.217,8.51,-230.837],
+        "rotation":[0.0,304.1339,0.0]
+      },
+      "Nwq4mjc5a": {
+        "position":[10901.1543,31.175,12223.9072],
+        "rotation":[0.0,296.8138,0.0]
+      },
+      "Nwq4mjeqd": {
+        "position":[-519.021,4.854,-237.756],
+        "rotation":[0.0,169.4119,0.0]
+      },
+      "Nwq4mjm0d": {
+        "position":[179.18,7.563,228.188],
+        "rotation":[-0.1495,83.2395,0.0001]
+      },
+      "Nwq4mjr00": {
+        "position":[-627.533,8.51,-242.081],
+        "rotation":[0.0,259.1339,0.0]
+      },
+      "Nwq4mjvks": {
+        "position":[11660.67,35.37,12089.541],
+        "rotation":[0.0,289.9467,0.0]
+      },
+      "Nwq4mjy4j": {
+        "position":[3305.346,43.284,3059.435],
+        "rotation":[0.0,216.4219,0.0]
+      },
+      "Nwq4mk5kh": {
+        "position":[7428.32,40.341,7897.957],
+        "rotation":[0.0,211.0612,0.0]
+      },
+      "Nwq4mk767": {
+        "position":[-324.254,5.323,172.531],
+        "rotation":[0.3217,245.2963,-0.1044]
+      },
+      "Nwq4mk7vg": {
+        "position":[-129.323,6.494,212.686],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4mkd26": {
+        "position":[2921.132,13.603,673.943],
+        "rotation":[0.0,258.7993,0.0]
+      },
+      "Nwq4mkf49": {
+        "position":[-578.649,7.935,-177.566],
+        "rotation":[-0.7989,215.869,0.2599]
+      },
+      "Nwq4mkk5u": {
+        "position":[-440.953,4.854,-424.16],
+        "rotation":[0.0,149.0146,0.0]
+      },
+      "Nwq4mkm7e": {
+        "position":[34.984,7.529,217.902],
+        "rotation":[0.0,263.0852,0.0]
+      },
+      "Nwq4mkrib": {
+        "position":[-342.561,5.209,161.68],
+        "rotation":[-0.2979,55.0326,0.1601]
+      },
+      "Nwq4mkrnk": {
+        "position":[-98.931,6.671,211.328],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4mkx27": {
+        "position":[141.044,7.515,228.059],
+        "rotation":[0.0344,263.2501,0.0013]
+      },
+      "Nwq4ml2g5": {
+        "position":[11604.917,35.251,12116.1855],
+        "rotation":[-0.3538,289.9479,0.0]
+      },
+      "Nwq4ml83z": {
+        "position":[-609.974,8.51,-253.985],
+        "rotation":[0.0,169.1338,0.0]
+      },
+      "Nwq4mldjv": {
+        "position":[107.483,7.529,228.027],
+        "rotation":[0.0,264.6062,0.0]
+      },
+      "Nwq4mllm8": {
+        "position":[-224.302,1.7,-675.621],
+        "rotation":[0.0,135.7936,0.0]
+      },
+      "Nwq4mlo7g": {
+        "position":[-237.003,1.7,-658.6],
+        "rotation":[0.0,136.4269,0.0]
+      },
+      "Nwq4mlwhu": {
+        "position":[7394.668,40.56,7851.784],
+        "rotation":[0.2365,31.5037,-1.274]
+      },
+      "Nwq4mlzik": {
+        "position":[-266.676,3.0,-668.596],
+        "rotation":[0.0,137.1829,0.0]
+      },
+      "Nwq4mm1hi": {
+        "position":[10032.2529,33.383,11077.4346],
+        "rotation":[0.0,48.4014,0.0]
+      },
+      "Nwq4mm3b2": {
+        "position":[3998.855,39.999,3612.484],
+        "rotation":[0.3254,54.1244,-0.0011]
+      },
+      "Nwq4mm73z": {
+        "position":[12020.2676,37.939,11714.0508],
+        "rotation":[0.0,342.7933,0.0]
+      },
+      "Nwq4mm9vg": {
+        "position":[-598.07,8.51,-236.426],
+        "rotation":[0.0,79.1338,0.0]
+      },
+      "Nwq4mmfcz": {
+        "position":[-73.89,6.82,214.271],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4mmhru": {
+        "position":[8350.479,40.168,9340.012],
+        "rotation":[0.0,203.3091,0.0]
+      },
+      "Nwq4mmwnn": {
+        "position":[-139.394,6.863,185.538],
+        "rotation":[0.0,263.0852,0.0]
+      },
+      "Nwq4mn4yy": {
+        "position":[-23.917,7.111,211.399],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4mn9np": {
+        "position":[-318.409,8.359,128.446],
+        "rotation":[0.0,239.7587,0.0]
+      },
+      "Nwq4mnp35": {
+        "position":[-176.665,6.221,218.984],
+        "rotation":[0.3303,275.6985,0.0727]
+      },
+      "Nwq4mnqah": {
+        "position":[-41.59,7.529,217.199],
+        "rotation":[0.0,277.8963,0.0]
+      },
+      "Nwq4mottw": {
+        "position":[1296.938,9.262,398.98],
+        "rotation":[0.0,263.0852,0.0]
+      },
+      "Nwq4moy9x": {
+        "position":[13.139,7.529,219.806],
+        "rotation":[0.0,263.0852,0.0]
+      },
+      "Nwq4mp3i8": {
+        "position":[-301.407,5.499,175.251],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4mp8ad": {
+        "position":[-94.747,6.864,190.953],
+        "rotation":[-0.114,83.0851,0.0]
+      },
+      "Nwq4mpg2v": {
+        "position":[4488.374,40.849,3957.369],
+        "rotation":[-0.4099,54.4637,-0.0001]
+      },
+      "Nwq4mpoci": {
+        "position":[-180.127,1.7,-716.247],
+        "rotation":[0.0,136.4269,0.0]
+      },
+      "Nwq4mprnt": {
+        "position":[10938.9385,31.175,12047.5879],
+        "rotation":[0.0,213.9959,0.0]
+      },
+      "Nwq4mqw2f": {
+        "position":[11986.4043,37.939,11812.1436],
+        "rotation":[0.0,342.7933,0.0]
+      },
+      "Nwq4mqype": {
+        "position":[11455.0352,35.377,12170.1094],
+        "rotation":[0.0,289.9467,0.0]
+      },
+      "Nwq4mrh60": {
+        "position":[4.063,7.275,211.269],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4mrisf": {
+        "position":[-621.218,8.51,-251.67],
+        "rotation":[0.0,214.1338,0.0]
+      },
+      "Nwq4mrm8k": {
+        "position":[-455.202,8.359,-6.527],
+        "rotation":[0.0,213.7093,0.0]
+      },
+      "Nwq4mrqb2": {
+        "position":[4214.824,38.612,3767.716],
+        "rotation":[-0.0598,54.4637,-0.0001]
+      },
+      "Nwq4mrsv4": {
+        "position":[-303.023,5.452,178.595],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4mrujb": {
+        "position":[214.071,7.529,230.044],
+        "rotation":[0.0,271.2792,0.0],
+        "flipSwitchStand": true
+      },
+      "Nwq4mrvj5": {
+        "position":[1932.318,12.722,505.746],
+        "rotation":[0.0,258.7993,0.0]
+      },
+      "Nwq4ms592": {
+        "position":[-439.173,4.854,-446.943],
+        "rotation":[0.0,160.3463,0.0]
+      },
+      "Nwq4msdvm": {
+        "position":[-13.546,7.529,214.957],
+        "rotation":[0.0,272.527,0.0]
+      },
+      "Nwq4msnnd": {
+        "position":[3526.047,27.187,2086.61],
+        "rotation":[0.0,152.5173,0.0]
+      },
+      "Nwq4mss6e": {
+        "position":[-139.705,6.863,190.633],
+        "rotation":[0.0,263.0852,0.0]
+      },
+      "Nwq4msxra": {
+        "position":[3399.204,19.916,1094.029],
+        "rotation":[0.0,198.1103,0.0]
+      },
+      "Nwq4mt5z4": {
+        "position":[150.503,7.529,231.709],
+        "rotation":[0.0,272.027,0.0],
+        "flipSwitchStand": true
+      },
+      "Nwq4mt6g6": {
+        "position":[-298.2,5.51,189.674],
+        "rotation":[0.2567,242.4074,-0.276]
+      },
+      "Nwq4mtfq2": {
+        "position":[8105.929,33.576,8828.569],
+        "rotation":[0.0,216.5864,0.0]
+      },
+      "Nwq4mtp9r": {
+        "position":[-271.127,2.737,-622.706],
+        "rotation":[-0.8889,316.5155,-0.064]
+      },
+      "Nwq4mtv8i": {
+        "position":[11784.2,36.107,12051.12],
+        "rotation":[0.3106,289.9467,0.0]
+      },
+      "Nwq4mty54": {
+        "position":[11545.48,35.377,12140.957],
+        "rotation":[0.0,106.7458,0.0]
+      },
+      "Nwq4mu1ib": {
+        "position":[-345.377,5.227,153.763],
+        "rotation":[-0.3006,55.9943,0.1551]
+      },
+      "Nwq4mu5gf": {
+        "position":[11785.2744,36.081,12057.6016],
+        "rotation":[-0.2376,109.9467,0.0]
+      },
+      "Nwq4mu5k0": {
+        "position":[-244.88,5.814,208.559],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4mu6d6": {
+        "position":[-159.259,6.319,213.479],
+        "rotation":[-0.3382,83.2967,-0.0001]
+      },
+      "Nwq4muc4u": {
+        "position":[-487.242,4.854,-340.099],
+        "rotation":[0.0,150.8999,0.0]
+      },
+      "Nwq4muk7o": {
+        "position":[9640.551,37.447,10743.0352],
+        "rotation":[0.0,234.2876,0.0]
+      },
+      "Nwq4muu7s": {
+        "position":[-604.385,8.51,-226.838],
+        "rotation":[0.0,34.1338,0.0]
+      },
+      "Nwq4mv7m0": {
+        "position":[7625.544,32.827,6796.998],
+        "rotation":[0.0,204.2465,0.0]
+      },
+      "Nwq4mvaha": {
+        "position":[57.821,7.576,215.666],
+        "rotation":[0.626,269.6641,0.0185]
+      },
+      "Nwq4mvi9f": {
+        "position":[11634.6621,35.124,12105.39],
+        "rotation":[0.2573,289.9467,0.0]
+      },
+      "Nwq4mvq9k": {
+        "position":[9768.543,33.612,10847.3828],
+        "rotation":[0.0,50.6514,0.0]
+      },
+      "Nwq4mvs57": {
+        "position":[12253.5664,37.516,11513.5264],
+        "rotation":[0.0,271.2218,0.0]
+      },
+      "Nwq4mvtdu": {
+        "position":[11824.0957,36.207,12043.5127],
+        "rotation":[0.0,289.9467,0.0]
+      },
+      "Nwq4mwa95": {
+        "position":[7273.625,42.153,7614.713],
+        "rotation":[0.2924,13.8072,-0.5162]
+      },
+      "Nwq4mwaiy": {
+        "position":[97.696,7.529,234.091],
+        "rotation":[0.0,263.0852,0.0]
+      },
+      "Nwq4mxj1s": {
+        "position":[10609.5332,34.042,12194.3994],
+        "rotation":[0.0,80.4185,0.0]
+      },
+      "Nwq4mxmpw": {
+        "position":[-557.498,7.464,-160.529],
+        "rotation":[-0.3084,215.8713,0.2599]
+      },
+      "Nwq4mxozu": {
+        "position":[10568.1719,26.028,11553.3],
+        "rotation":[0.0,227.5614,0.0]
+      },
+      "Nwq4mxpq5": {
+        "position":[10836.8945,31.175,12232.7783],
+        "rotation":[0.0,80.4185,0.0]
+      },
+      "Nwq4mxq9i": {
+        "position":[-225.89,1.7,-679.5],
+        "rotation":[0.0,136.4269,0.0]
+      },
+      "Nwq4my2se": {
+        "position":[3569.885,45.052,3298.017],
+        "rotation":[0.0,233.4018,0.0]
+      },
+      "Nwq4my81u": {
+        "position":[7307.709,32.827,6134.077],
+        "rotation":[0.0,204.2465,0.0]
+      },
+      "Nwq4mych7": {
+        "position":[-500.674,7.274,-84.531],
+        "rotation":[-1.1608,24.3748,-0.0717]
+      },
+      "Nwq4mysaf": {
+        "position":[3219.292,12.941,816.86],
+        "rotation":[-0.836,48.8402,0.0]
+      },
+      "Nwq4myuv7": {
+        "position":[-355.925,4.162,-540.97],
+        "rotation":[-0.8847,319.3271,-0.1075]
+      },
+      "Nwq4mz4j4": {
+        "position":[5303.677,43.52,4531.178],
+        "rotation":[0.0634,55.2106,0.0]
+      },
+      "Nwq4mz7ae": {
+        "position":[3243.002,35.074,2520.506],
+        "rotation":[0.0,152.5173,0.0]
+      },
+      "Nwq4mzk07": {
+        "position":[-379.07,4.665,-525.869],
+        "rotation":[0.0,147.6683,0.0]
+      },
+      "Nwq4mzr7q": {
+        "position":[-149.595,3.0,-793.474],
+        "rotation":[0.0,136.3123,0.0]
+      },
+      "Nwq4mztu2": {
+        "position":[-542.006,7.169,-139.091],
+        "rotation":[-0.7989,215.869,0.2599]
+      }
+    },
+    "segments": {
+      "Swq4m04fk": {
+        "a": "Nwq4m5tpv",
+        "b": "Nwq4mrujb",
+        "groupId": ""
+      },
+      "Swq4m078n": {
+        "a": "Nwq4mrujb",
+        "b": "Nwq4m7cw1",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4m0f8j": {
+        "a": "Nwq4m0xun",
+        "b": "Nwq4m375l",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4m0jln": {
+        "a": "Nwq4mk7vg",
+        "b": "Nwq4m7b7c",
+        "groupId": ""
+      },
+      "Swq4m0sag": {
+        "a": "Nwq4m4udn",
+        "b": "Nwq4mrsv4",
+        "groupId": ""
+      },
+      "Swq4m1045": {
+        "a": "Nwq4mlo7g",
+        "b": "Nwq4m9i47",
+        "groupId": "",
+        "speedLimit": 5
+      },
+      "Swq4m10wk": {
+        "a": "Nwq4md2qb",
+        "b": "Nwq4mtfq2",
+        "groupId": ""
+      },
+      "Swq4m1d5l": {
+        "a": "Nwq4m6dcg",
+        "b": "Nwq4muc4u",
+        "groupId": ""
+      },
+      "Swq4m1dj9": {
+        "a": "Nwq4mcoeq",
+        "b": "Nwq4m1wxl",
+        "groupId": ""
+      },
+      "Swq4m1n4s": {
+        "a": "Nwq4m4pw3",
+        "b": "Nwq4mcthy",
+        "groupId": ""
+      },
+      "Swq4m1ym3": {
+        "a": "Nwq4mc155",
+        "b": "Nwq4mvaha"
+      },
+      "Swq4m21tr": {
+        "a": "Nwq4mccrb",
+        "b": "Nwq4ma07y",
+        "groupId": "",
+        "flags": 2
+      },
+      "Swq4m2cln": {
+        "a": "Nwq4m9f5g",
+        "b": "Nwq4m4xif",
+        "groupId": ""
+      },
+      "Swq4m2dbz": {
+        "a": "Nwq4mcthy",
+        "b": "Nwq4msnnd",
+        "groupId": ""
+      },
+      "Swq4m2gy5": {
+        "a": "Nwq4m7b7c",
+        "b": "Nwq4mt6g6"
+      },
+      "Swq4m2l0b": {
+        "a": "Nwq4mvi9f",
+        "b": "Nwq4ml2g5",
+        "groupId": ""
+      },
+      "Swq4m347n": {
+        "a": "Nwq4m0ly1",
+        "b": "Nwq4m7qri",
+        "groupId": ""
+      },
+      "Swq4m36jc": {
+        "a": "Nwq4m8c78",
+        "b": "Nwq4mkk5u",
+        "groupId": ""
+      },
+      "Swq4m3kxz": {
+        "a": "Nwq4m4g0b",
+        "b": "Nwq4mhu7b",
+        "groupId": ""
+      },
+      "Swq4m3mmh": {
+        "a": "Nwq4mg966",
+        "b": "Nwq4mjc5a",
+        "groupId": "",
+        "speedLimit": 10,
+        "flags": 2
+      },
+      "Swq4m3to4": {
+        "a": "Nwq4mxozu",
+        "b": "Nwq4mbp3t",
+        "groupId": ""
+      },
+      "Swq4m3zkw": {
+        "a": "Nwq4m7cw1",
+        "b": "Nwq4mkx27",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4m47fk": {
+        "a": "Nwq4mlzik",
+        "b": "Nwq4mzr7q",
+        "groupId": ""
+      },
+      "Swq4m4op0": {
+        "a": "Nwq4mu6d6",
+        "b": "Nwq4mhrxs",
+        "groupId": ""
+      },
+      "Swq4m4s5l": {
+        "a": "Nwq4mysaf",
+        "b": "Nwq4msxra",
+        "groupId": ""
+      },
+      "Swq4m4tnu": {
+        "a": "Nwq4mtv8i",
+        "b": "Nwq4mvi9f",
+        "groupId": ""
+      },
+      "Swq4m52c1": {
+        "a": "Nwq4mjy4j",
+        "b": "Nwq4mgzlv",
+        "groupId": ""
+      },
+      "Swq4m55d7": {
+        "a": "Nwq4mxpq5",
+        "b": "Nwq4mizh6",
+        "groupId": ""
+      },
+      "Swq4m5635": {
+        "a": "Nwq4m4n1r",
+        "b": "Nwq4mezwq",
+        "groupId": ""
+      },
+      "Swq4m59ro": {
+        "a": "Nwq4mnqah",
+        "b": "Nwq4msdvm"
+      },
+      "Swq4m5cpo": {
+        "a": "Nwq4m7qri",
+        "b": "Nwq4mh4md",
+        "groupId": ""
+      },
+      "Swq4m5o84": {
+        "a": "Nwq4mrsv4",
+        "b": "Nwq4mk767",
+        "groupId": ""
+      },
+      "Swq4m62ly": {
+        "a": "Nwq4mkd26",
+        "b": "Nwq4mysaf",
+        "groupId": ""
+      },
+      "Swq4m648c": {
+        "a": "Nwq4m5rtq",
+        "b": "Nwq4mdft3",
+        "groupId": ""
+      },
+      "Swq4m6fiw": {
+        "a": "Nwq4mircj",
+        "b": "Nwq4mf39t",
+        "groupId": ""
+      },
+      "Swq4m6h45": {
+        "a": "Nwq4mz7ae",
+        "b": "Nwq4mjy4j",
+        "groupId": ""
+      },
+      "Swq4m6lav": {
+        "a": "Nwq4mp3i8",
+        "b": "Nwq4mu1ib",
+        "groupId": ""
+      },
+      "Swq4m6q1r": {
+        "a": "Nwq4mztu2",
+        "b": "Nwq4m496y",
+        "groupId": ""
+      },
+      "Swq4m6syg": {
+        "a": "Nwq4mkm7e",
+        "b": "Nwq4m0sdd",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4m6yyf": {
+        "a": "Nwq4m7cw1",
+        "b": "Nwq4mt5z4",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4m71c6": {
+        "a": "Nwq4mdr4z",
+        "b": "Nwq4mk5kh",
+        "groupId": ""
+      },
+      "Swq4m72jv": {
+        "a": "Nwq4mn9np",
+        "b": "Nwq4mmwnn",
+        "groupId": ""
+      },
+      "Swq4m75hk": {
+        "a": "Nwq4mezef",
+        "b": "Nwq4muk7o",
+        "groupId": ""
+      },
+      "Swq4m76zw": {
+        "a": "Nwq4mty54",
+        "b": "Nwq4mga0n",
+        "groupId": ""
+      },
+      "Swq4m7nas": {
+        "a": "Nwq4mnqah",
+        "b": "Nwq4m3o6m",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4m7npz": {
+        "a": "Nwq4mtfq2",
+        "b": "Nwq4mmhru",
+        "groupId": ""
+      },
+      "Swq4m7tc4": {
+        "a": "Nwq4mn4yy",
+        "b": "Nwq4mmfcz",
+        "groupId": ""
+      },
+      "Swq4m7zoi": {
+        "a": "Nwq4m4d77",
+        "b": "Nwq4m9f5g",
+        "groupId": ""
+      },
+      "Swq4m8fzj": {
+        "a": "Nwq4m1wxl",
+        "b": "Nwq4me1kj",
+        "groupId": ""
+      },
+      "Swq4m8h6j": {
+        "a": "Nwq4m4p3s",
+        "b": "Nwq4m9vl8",
+        "groupId": ""
+      },
+      "Swq4m8q4k": {
+        "a": "Nwq4mkx27",
+        "b": "Nwq4m0xun",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4m8uhz": {
+        "a": "Nwq4mnp35",
+        "b": "Nwq4m9ssd",
+        "groupId": ""
+      },
+      "Swq4m8wju": {
+        "a": "Nwq4mmfcz",
+        "b": "Nwq4mkrnk",
+        "groupId": ""
+      },
+      "Swq4m92j8": {
+        "a": "Nwq4mm73z",
+        "b": "Nwq4mvs57",
+        "groupId": ""
+      },
+      "Swq4m9cec": {
+        "a": "Nwq4mmhru",
+        "b": "Nwq4m35y2",
+        "groupId": ""
+      },
+      "Swq4m9gpl": {
+        "a": "Nwq4mych7",
+        "b": "Nwq4m4d77",
+        "groupId": ""
+      },
+      "Swq4m9j0z": {
+        "a": "Nwq4mu5gf",
+        "b": "Nwq4m9m5e",
+        "groupId": ""
+      },
+      "Swq4m9ln0": {
+        "a": "Nwq4mprnt",
+        "b": "Nwq4m8jub",
+        "groupId": ""
+      },
+      "Swq4m9m0x": {
+        "a": "Nwq4m2j26",
+        "b": "Nwq4mpg2v",
+        "groupId": ""
+      },
+      "Swq4m9ucy": {
+        "a": "Nwq4mvtdu",
+        "b": "Nwq4mtv8i",
+        "groupId": ""
+      },
+      "Swq4m9vib": {
+        "a": "Nwq4me7be",
+        "b": "Nwq4mhdis",
+        "groupId": ""
+      },
+      "Swq4ma26m": {
+        "a": "Nwq4m5rtq",
+        "b": "Nwq4mnp35",
+        "groupId": ""
+      },
+      "Swq4ma6oe": {
+        "a": "Nwq4myuv7",
+        "b": "Nwq4m9ezo",
+        "groupId": ""
+      },
+      "Swq4ma8ae": {
+        "a": "Nwq4mprnt",
+        "b": "Nwq4mg966",
+        "groupId": ""
+      },
+      "Swq4mafil": {
+        "a": "Nwq4m496y",
+        "b": "Nwq4mhddb",
+        "groupId": ""
+      },
+      "Swq4maoyb": {
+        "a": "Nwq4mm1hi",
+        "b": "Nwq4mdp94",
+        "groupId": ""
+      },
+      "Swq4mat7f": {
+        "a": "Nwq4m9g7w",
+        "b": "Nwq4moy9x",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4mawvn": {
+        "a": "Nwq4muc4u",
+        "b": "Nwq4m8c78",
+        "groupId": ""
+      },
+      "Swq4mbodv": {
+        "a": "Nwq4mkk5u",
+        "b": "Nwq4mf39t",
+        "groupId": ""
+      },
+      "Swq4mbsol": {
+        "a": "Nwq4mlwhu",
+        "b": "Nwq4mk5kh",
+        "groupId": ""
+      },
+      "Swq4mc1ag": {
+        "a": "Nwq4m8jub",
+        "b": "Nwq4mqype",
+        "groupId": ""
+      },
+      "Swq4mcesg": {
+        "a": "Nwq4mefjm",
+        "b": "Nwq4m375l"
+      },
+      "Swq4mch1u": {
+        "a": "Nwq4m9bgr",
+        "b": "Nwq4maz0l",
+        "groupId": ""
+      },
+      "Swq4mcl0s": {
+        "a": "Nwq4m9lia",
+        "b": "Nwq4m9ssd"
+      },
+      "Swq4mddhj": {
+        "a": "Nwq4mjc5a",
+        "b": "Nwq4mxpq5",
+        "groupId": ""
+      },
+      "Swq4mdhlb": {
+        "a": "Nwq4m7p8f",
+        "b": "Nwq4mhtjr",
+        "groupId": ""
+      },
+      "Swq4mdkl7": {
+        "a": "Nwq4mdp94",
+        "b": "Nwq4mxozu",
+        "groupId": ""
+      },
+      "Swq4me6n9": {
+        "a": "Nwq4m623g",
+        "b": "Nwq4mlzik",
+        "groupId": ""
+      },
+      "Swq4me88g": {
+        "a": "Nwq4ml2g5",
+        "b": "Nwq4m4n1r",
+        "groupId": ""
+      },
+      "Swq4mea7g": {
+        "a": "Nwq4mga0n",
+        "b": "Nwq4m9m5e",
+        "groupId": ""
+      },
+      "Swq4meer5": {
+        "a": "Nwq4maz0l",
+        "b": "Nwq4md2qb",
+        "groupId": ""
+      },
+      "Swq4meg08": {
+        "a": "Nwq4m302a",
+        "b": "Nwq4mpg2v",
+        "groupId": ""
+      },
+      "Swq4melq3": {
+        "a": "Nwq4meiv4",
+        "b": "Nwq4m5tpv",
+        "groupId": ""
+      },
+      "Swq4menp0": {
+        "a": "Nwq4mircj",
+        "b": "Nwq4mj1ye",
+        "groupId": ""
+      },
+      "Swq4mepzk": {
+        "a": "Nwq4mt5z4",
+        "b": "Nwq4m9g7w",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4met7t": {
+        "a": "Nwq4mldjv",
+        "b": "Nwq4mkm7e",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4meylb": {
+        "a": "Nwq4m7k7u",
+        "b": "Nwq4mdmks",
+        "groupId": ""
+      },
+      "Swq4mf3mz": {
+        "a": "Nwq4my2se",
+        "b": "Nwq4mm3b2",
+        "groupId": ""
+      },
+      "Swq4mf7rx": {
+        "a": "Nwq4m3o6m",
+        "b": "Nwq4mcdmj",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4mfccr": {
+        "a": "Nwq4m4p3s",
+        "b": "Nwq4m2j26",
+        "groupId": ""
+      },
+      "Swq4mfggb": {
+        "a": "Nwq4msdvm",
+        "b": "Nwq4m0sdd"
+      },
+      "Swq4mfq5s": {
+        "a": "Nwq4mhqv2",
+        "b": "Nwq4m6dcg",
+        "groupId": ""
+      },
+      "Swq4mfunx": {
+        "a": "Nwq4mk767",
+        "b": "Nwq4mkrib",
+        "groupId": ""
+      },
+      "Swq4mfwkt": {
+        "a": "Nwq4mdmks",
+        "b": "Nwq4mrh60",
+        "groupId": ""
+      },
+      "Swq4mgfyw": {
+        "a": "Nwq4mbp3t",
+        "b": "Nwq4mprnt",
+        "groupId": ""
+      },
+      "Swq4mgldo": {
+        "a": "Nwq4mxq9i",
+        "b": "Nwq4mexna",
+        "groupId": ""
+      },
+      "Swq4mgogz": {
+        "a": "Nwq4mhrxs",
+        "b": "Nwq4mt6g6"
+      },
+      "Swq4mgviu": {
+        "a": "Nwq4mc4ye",
+        "b": "Nwq4mjm0d",
+        "groupId": ""
+      },
+      "Swq4mgx14": {
+        "a": "Nwq4m5tpv",
+        "b": "Nwq4mottw",
+        "groupId": ""
+      },
+      "Swq4mh2pq": {
+        "a": "Nwq4mmfcz",
+        "b": "Nwq4mfq75",
+        "groupId": ""
+      },
+      "Swq4mh2t0": {
+        "a": "Nwq4mottw",
+        "b": "Nwq4mrvj5",
+        "groupId": ""
+      },
+      "Swq4mhlw0": {
+        "a": "Nwq4m5bts",
+        "b": "Nwq4mych7",
+        "groupId": ""
+      },
+      "Swq4mhmvy": {
+        "a": "Nwq4md7aw",
+        "b": "Nwq4mss6e",
+        "groupId": ""
+      },
+      "Swq4mhqgp": {
+        "a": "borden-turntable-free-b",
+        "b": "Nwq4me6rm"
+      },
+      "Swq4mhvx0": {
+        "a": "Nwq4mbrhe",
+        "b": "Nwq4mnqah",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4mhw9m": {
+        "a": "Nwq4mlwhu",
+        "b": "Nwq4mh4md",
+        "groupId": ""
+      },
+      "Swq4mi5t5": {
+        "a": "Nwq4mxmpw",
+        "b": "Nwq4me6rm",
+        "groupId": ""
+      },
+      "Swq4miap2": {
+        "a": "Nwq4mwaiy",
+        "b": "Nwq4mbrhe",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4miir4": {
+        "a": "Nwq4mfq75",
+        "b": "Nwq4mk7vg",
+        "groupId": ""
+      },
+      "Swq4miujs": {
+        "a": "Nwq4mrvj5",
+        "b": "Nwq4mkd26",
+        "groupId": ""
+      },
+      "Swq4miztl": {
+        "a": "Nwq4mm3b2",
+        "b": "Nwq4mrqb2",
+        "groupId": ""
+      },
+      "Swq4mj3pl": {
+        "a": "Nwq4mztu2",
+        "b": "Nwq4mxmpw",
+        "groupId": ""
+      },
+      "Swq4mj4xi": {
+        "a": "Nwq4mg7lp",
+        "b": "Nwq4mhtjr",
+        "groupId": ""
+      },
+      "Swq4mj7u4": {
+        "a": "Nwq4m8c78",
+        "b": "Nwq4ms592",
+        "groupId": ""
+      },
+      "Swq4mj8rk": {
+        "a": "Nwq4mss6e",
+        "b": "Nwq4mg7lp",
+        "groupId": ""
+      },
+      "Swq4mjayp": {
+        "a": "Nwq4m9ixx",
+        "b": "Nwq4mztu2",
+        "groupId": ""
+      },
+      "Swq4mjjh8": {
+        "a": "Nwq4mrh60",
+        "b": "Nwq4mn4yy",
+        "groupId": ""
+      },
+      "Swq4mjna9": {
+        "a": "Nwq4msnnd",
+        "b": "Nwq4mz7ae",
+        "groupId": ""
+      },
+      "Swq4mjs70": {
+        "a": "Nwq4m4d77",
+        "b": "Nwq4m9ixx",
+        "groupId": ""
+      },
+      "Swq4mkaet": {
+        "a": "Nwq4msxra",
+        "b": "Nwq4m4pw3",
+        "groupId": ""
+      },
+      "Swq4mkb24": {
+        "a": "Nwq4m35y2",
+        "b": "Nwq4mezef",
+        "groupId": ""
+      },
+      "Swq4mkk6s": {
+        "a": "Nwq4m6dcg",
+        "b": "Nwq4mjeqd",
+        "groupId": ""
+      },
+      "Swq4mkqyk": {
+        "a": "Nwq4mvs57",
+        "b": "Nwq4me7be",
+        "groupId": ""
+      },
+      "Swq4ml6ln": {
+        "a": "Nwq4mkf49",
+        "b": "Nwq4mbe21",
+        "groupId": ""
+      },
+      "Swq4mljw3": {
+        "a": "Nwq4m9i47",
+        "b": "Nwq4mtp9r",
+        "groupId": ""
+      },
+      "Swq4mlk7o": {
+        "a": "Nwq4m4no1",
+        "b": "Nwq4mp3i8",
+        "groupId": ""
+      },
+      "Swq4mm1ux": {
+        "a": "Nwq4ma07y",
+        "b": "Nwq4mz4j4",
+        "groupId": ""
+      },
+      "Swq4mm2jm": {
+        "a": "Nwq4mjeqd",
+        "b": "Nwq4m5bts",
+        "groupId": ""
+      },
+      "Swq4mm7dm": {
+        "a": "Nwq4m496y",
+        "b": "Nwq4mkf49",
+        "groupId": ""
+      },
+      "Swq4mmyix": {
+        "a": "Nwq4m0sdd",
+        "b": "Nwq4m375l"
+      },
+      "Swq4mn45p": {
+        "a": "Nwq4me1kj",
+        "b": "Nwq4m0ly1",
+        "groupId": ""
+      },
+      "Swq4mn8tl": {
+        "a": "Nwq4mn4yy",
+        "b": "Nwq4m4udn",
+        "groupId": ""
+      },
+      "Swq4mna6w": {
+        "a": "Nwq4m2j26",
+        "b": "Nwq4mcm9k",
+        "groupId": ""
+      },
+      "Swq4mnix6": {
+        "a": "Nwq4m002b",
+        "b": "Nwq4mhqv2",
+        "groupId": ""
+      },
+      "Swq4mnnsf": {
+        "a": "Nwq4miukl",
+        "b": "Nwq4mu5k0"
+      },
+      "Swq4mnpej": {
+        "a": "Nwq4m33i7",
+        "b": "Nwq4myuv7",
+        "groupId": ""
+      },
+      "Swq4mnuk5": {
+        "a": "Nwq4mvaha",
+        "b": "Nwq4mefjm"
+      },
+      "Swq4mo235": {
+        "a": "Nwq4mcdmj",
+        "b": "Nwq4m9lia"
+      },
+      "Swq4mo6em": {
+        "a": "Nwq4mgzlv",
+        "b": "Nwq4my2se",
+        "groupId": ""
+      },
+      "Swq4mobdo": {
+        "a": "Nwq4moy9x",
+        "b": "Nwq4msdvm",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4movax": {
+        "a": "Nwq4m9ezo",
+        "b": "Nwq4mtp9r",
+        "groupId": ""
+      },
+      "Swq4movgy": {
+        "a": "Nwq4m9f5g",
+        "b": "Nwq4m7p8f",
+        "groupId": ""
+      },
+      "Swq4moy0y": {
+        "a": "Nwq4mc155",
+        "b": "Nwq4mc4ye",
+        "groupId": ""
+      },
+      "Swq4mp3p3": {
+        "a": "Nwq4mvtdu",
+        "b": "Nwq4mqw2f",
+        "groupId": ""
+      },
+      "Swq4mphn5": {
+        "a": "Nwq4mwa95",
+        "b": "Nwq4mdr4z",
+        "groupId": ""
+      },
+      "Swq4mpwaw": {
+        "a": "Nwq4muk7o",
+        "b": "Nwq4mvq9k",
+        "groupId": ""
+      },
+      "Swq4mqb28": {
+        "a": "Nwq4mvq9k",
+        "b": "Nwq4mm1hi",
+        "groupId": ""
+      },
+      "Swq4mqfxp": {
+        "a": "Nwq4mt5z4",
+        "b": "Nwq4mldjv",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4mqfzi": {
+        "a": "Nwq4mlo7g",
+        "b": "Nwq4m3525",
+        "groupId": ""
+      },
+      "Swq4mqjxw": {
+        "a": "Nwq4mrqb2",
+        "b": "Nwq4m302a",
+        "groupId": ""
+      },
+      "Swq4mqkg2": {
+        "a": "Nwq4mrh60",
+        "b": "Nwq4m4no1",
+        "groupId": ""
+      },
+      "Swq4mqlvk": {
+        "a": "Nwq4mllm8",
+        "b": "Nwq4m2lns",
+        "groupId": ""
+      },
+      "Swq4mqwtv": {
+        "a": "Nwq4mcdss",
+        "b": "Nwq4mxq9i",
+        "groupId": ""
+      },
+      "Swq4mr4fl": {
+        "a": "Nwq4mizh6",
+        "b": "Nwq4m0tog",
+        "groupId": "",
+        "speedLimit": 10,
+        "flags": 2
+      },
+      "Swq4mrchm": {
+        "a": "Nwq4mt6g6",
+        "b": "Nwq4mk767"
+      },
+      "Swq4mrcm6": {
+        "a": "Nwq4mhu7b",
+        "b": "Nwq4mqype",
+        "groupId": ""
+      },
+      "Swq4mrjdm": {
+        "a": "Nwq4mmwnn",
+        "b": "Nwq4mp8ad",
+        "groupId": ""
+      },
+      "Swq4ms3az": {
+        "a": "Nwq4meiv4",
+        "b": "Nwq4mp8ad",
+        "groupId": ""
+      },
+      "Swq4msrfz": {
+        "a": "Nwq4mcdss",
+        "b": "Nwq4m7ei4",
+        "groupId": "",
+        "speedLimit": 5
+      },
+      "Swq4mt83a": {
+        "a": "Nwq4ma9j2",
+        "b": "Nwq4my81u",
+        "groupId": ""
+      },
+      "Swq4mtfl0": {
+        "a": "Nwq4mj1ye",
+        "b": "Nwq4m002b",
+        "groupId": ""
+      },
+      "Swq4mti84": {
+        "a": "Nwq4myuv7",
+        "b": "Nwq4mircj",
+        "groupId": ""
+      },
+      "Swq4muhx6": {
+        "a": "Nwq4mu5gf",
+        "b": "Nwq4mvtdu",
+        "groupId": ""
+      },
+      "Swq4muk1z": {
+        "a": "Nwq4mjm0d",
+        "b": "Nwq4mrujb",
+        "groupId": ""
+      },
+      "Swq4muny8": {
+        "a": "Nwq4mk5kh",
+        "b": "Nwq4m9bgr",
+        "groupId": ""
+      },
+      "Swq4mv3lg": {
+        "a": "Nwq4mi79q",
+        "b": "Nwq4m33i7",
+        "groupId": ""
+      },
+      "Swq4mv73j": {
+        "a": "Nwq4m9g7w",
+        "b": "Nwq4mwaiy",
+        "groupId": "",
+        "flags": 16
+      },
+      "Swq4mvgxs": {
+        "a": "Nwq4mz4j4",
+        "b": "Nwq4ma9j2",
+        "groupId": ""
+      },
+      "Swq4mvin0": {
+        "a": "Nwq4m24g1",
+        "b": "Nwq4mu6d6",
+        "groupId": ""
+      },
+      "Swq4mvjzy": {
+        "a": "Nwq4md7aw",
+        "b": "Nwq4m7k7u",
+        "groupId": ""
+      },
+      "Swq4mwd59": {
+        "a": "Nwq4mv7m0",
+        "b": "Nwq4mcoeq",
+        "groupId": ""
+      },
+      "Swq4mwhwz": {
+        "a": "Nwq4m24g1",
+        "b": "Nwq4m5rtq",
+        "groupId": ""
+      },
+      "Swq4mwkqq": {
+        "a": "Nwq4mf39t",
+        "b": "Nwq4mzk07",
+        "groupId": ""
+      },
+      "Swq4mwyeg": {
+        "a": "Nwq4mty54",
+        "b": "Nwq4m4n1r",
+        "groupId": ""
+      },
+      "Swq4mx713": {
+        "a": "Nwq4mu5k0",
+        "b": "Nwq4mhrxs"
+      },
+      "Swq4mx9ro": {
+        "a": "Nwq4m3525",
+        "b": "Nwq4mpoci",
+        "groupId": ""
+      },
+      "Swq4mxe2u": {
+        "a": "Nwq4m0xsy",
+        "b": "Nwq4mwa95",
+        "groupId": ""
+      },
+      "Swq4mxmex": {
+        "a": "Nwq4mezwq",
+        "b": "Nwq4mjvks",
+        "groupId": ""
+      },
+      "Swq4mxnhm": {
+        "a": "Nwq4mfq75",
+        "b": "Nwq4m24g1",
+        "groupId": ""
+      },
+      "Swq4my86d": {
+        "a": "Nwq4m4xif",
+        "b": "Nwq4mrm8k",
+        "groupId": ""
+      },
+      "Swq4my9qm": {
+        "a": "Nwq4mdmks",
+        "b": "Nwq4mc155",
+        "groupId": ""
+      },
+      "Swq4myahv": {
+        "a": "Nwq4mdft3",
+        "b": "Nwq4mu5k0",
+        "groupId": ""
+      },
+      "Swq4myb8u": {
+        "a": "Nwq4my81u",
+        "b": "Nwq4mv7m0",
+        "groupId": ""
+      },
+      "Swq4myd11": {
+        "a": "Nwq4m0tog",
+        "b": "Nwq4m4g0b",
+        "groupId": ""
+      },
+      "Swq4myfpc": {
+        "a": "Nwq4mzk07",
+        "b": "Nwq4m623g",
+        "groupId": ""
+      },
+      "Swq4myn1l": {
+        "a": "Nwq4mcm9k",
+        "b": "Nwq4mccrb",
+        "groupId": ""
+      },
+      "Swq4myo56": {
+        "a": "Nwq4mcdss",
+        "b": "Nwq4mllm8",
+        "groupId": ""
+      },
+      "Swq4mys4c": {
+        "a": "Nwq4m9ssd",
+        "b": "Nwq4miukl",
+        "groupId": ""
+      },
+      "Swq4mz0ms": {
+        "a": "Nwq4mrqb2",
+        "b": "Nwq4m9vl8",
+        "groupId": ""
+      },
+      "Swq4mz0px": {
+        "a": "Nwq4mqype",
+        "b": "Nwq4mty54",
+        "groupId": ""
+      },
+      "Swq4mz2yt": {
+        "a": "Nwq4m7ei4",
+        "b": "Nwq4mi79q",
+        "groupId": ""
+      },
+      "Swq4mzdeo": {
+        "a": "Nwq4mxpq5",
+        "b": "Nwq4mxj1s",
+        "groupId": ""
+      },
+      "Swq4mzpor": {
+        "a": "Nwq4mrm8k",
+        "b": "Nwq4mn9np",
+        "groupId": ""
+      },
+      "Swq4mzqbn": {
+        "a": "Nwq4me1kj",
+        "b": "Nwq4m0xsy",
+        "groupId": ""
+      },
+      "Swq4mzvar": {
+        "a": "Nwq4mqw2f",
+        "b": "Nwq4mm73z",
+        "groupId": ""
+      },
+      "Swq4mzycp": {
+        "a": "Nwq4ms592",
+        "b": "Nwq4m8p0f",
+        "groupId": "",
+        "flags": 2
+      }
+    },
+    "turntables": {
+      "borden-turntable": {
+        "position":[-612.801,8.51,-239.254],
+        "rotation":[0.0,214.1338,0.0],
+        "radius": 15.0,
+        "subdivisions": 8,
+        "nodeIds": [
+          "Nwq4mrisf",
+          "Nwq4mjr00",
+          "Nwq4mjbu1",
+          "Nwq4m8vc3",
+          "Nwq4muu7s",
+          "Nwq4mm9vg",
+          "Nwq4m0xh7",
+          "Nwq4ml83z"
+        ],
+        "defaultStopIndex": 0,
+        "bridgeGroupId": ""
+      }
+    }
+  },
+  "ops": {
+    "areas": {
+      "albany": {
+        "name": "Albany",
+        "radius": 500.0,
+        "tagColor": "ffffff",
+        "position":[4358.152,38.08074,3828.403],
+        "industries": {
+          "albany-station": {
+            "name": "Albany Station",
+            "position":[4294.357,38.08074,3828.403],
+            "usesContract": false,
+            "trackSpans": {},
+            "components": {}
+          }
+        }
+      },
+      "borden": {
+        "name": "Borden",
+        "radius": 250.0,
+        "tagColor": "ffffff",
+        "position":[41.71173,6.71327972,202.69075],
+        "industries": {
+          "borden-station": {
+            "name": "Borden Station",
+            "position":[-12.1368027,7.78723526,192.27478],
+            "usesContract": false,
+            "trackSpans": {},
+            "components": {}
+          }
+        }
+      },
+      "carleton": {
+        "name": "Carleton",
+        "radius": 250.0,
+        "tagColor": "ffffff",
+        "position":[2256.05469,12.3255692,575.7631],
+        "industries": {
+          "carleton-station": {
+            "name": "Carleton Station",
+            "position":[2236.45459,11.723999,565.628],
+            "usesContract": false,
+            "trackSpans": {},
+            "components": {}
+          }
+        }
+      },
+      "emerald": {
+        "name": "Emerald",
+        "radius": 500.0,
+        "tagColor": "ffffff",
+        "position":[11674.375,36.2007446,12070.9121],
+        "industries": {
+          "emerald-station": {
+            "name": "Emerald Station",
+            "position":[11673.7227,36.5054,12104.4385],
+            "usesContract": false,
+            "trackSpans": {},
+            "components": {}
+          },
+          "emerald-team": {
+            "name": "Emerald Team Track",
+            "position":[11665.1309,35.3576355,12074.0635],
+            "usesContract": false,
+            "trackSpans": {
+              "teamtrack": [
+                "Swq4mxmex|a|6.563196",
+                "Swq4mxmex|b|2.043301"
+              ]
+            },
+            "components": {
+              "teamtrack": {
+                "kind": "TeamTrack",
+                "idealCars": 2.0,
+                "profileEntries": [
+                  {
+                    "tag": null,
+                    "export": false,
+                    "loadId": "rr/farming-machinery",
+                    "loadingTime": 600.0,
+                    "carTypeFilter": "*"
+                  },
+                  {
+                    "tag": null,
+                    "export": false,
+                    "loadId": "rr/building-supplies",
+                    "loadingTime": 1200.0,
+                    "carTypeFilter": "*"
+                  },
+                  {
+                    "tag": null,
+                    "export": true,
+                    "loadId": "rr/debris",
+                    "loadingTime": 1200.0,
+                    "carTypeFilter": "*"
+                  },
+                  {
+                    "tag": null,
+                    "export": false,
+                    "loadId": "rr/boxcar-furniture",
+                    "loadingTime": 2400.0,
+                    "carTypeFilter": "*"
+                  },
+                  {
+                    "tag": null,
+                    "export": false,
+                    "loadId": "rr/coal",
+                    "loadingTime": 3600.0,
+                    "carTypeFilter": "*"
+                  }
+                ],
+                "name": "Team Track",
+                "trackSpans": [
+                  "teamtrack"
+                ],
+                "carTypeFilter": "*"
+              }
+            }
+          }
+        }
+      },
+      "ferry": {
+        "name": "Ferry Dock",
+        "radius": 500.0,
+        "tagColor": "ffffff",
+        "position":[-491.341827,2.492218,-369.437042],
+        "industries": {
+          "dock-steam": {
+            "name": "Steam Plant",
+            "position":[-432.143616,4.638344,-460.568],
+            "usesContract": false,
+            "trackSpans": {
+              "steam-track": [
+                "Swq4mj7u4|a|68.29007",
+                "Swq4mzycp|b|1.919233"
+              ]
+            },
+            "components": {
+              "industryunloader": {
+                "kind": "IndustryUnloader",
+                "loadId": "rr/coal",
+                "carUnloadRate": 1.0,
+                "storageConsumptionRate": 1.0,
+                "maxStorage": 5.0,
+                "orderAwayEmpties": true,
+                "orderLoads": true,
+                "name": "Steam Plant",
+                "trackSpans": [
+                  "steam-track"
+                ],
+                "carTypeFilter": "HM"
+              }
+            }
+          },
+          "ferry-team": {
+            "name": "Borden Team Track",
+            "position":[-551.7752,6.890068,-223.300781],
+            "usesContract": false,
+            "trackSpans": {
+              "teamtrack": [
+                "Swq4mm7dm|a|24.99959",
+                "Swq4ml6ln|b|2.005859"
+              ]
+            },
+            "components": {
+              "dock-teamtrack": {
+                "kind": "TeamTrack",
+                "idealCars": 2.0,
+                "profileEntries": [
+                  {
+                    "tag": null,
+                    "export": true,
+                    "loadId": "rr/boxcar-generic",
+                    "loadingTime": 1200.0,
+                    "carTypeFilter": "XM"
+                  },
+                  {
+                    "tag": null,
+                    "export": false,
+                    "loadId": "rr/boxcar-generic",
+                    "loadingTime": 1200.0,
+                    "carTypeFilter": "XM"
+                  }
+                ],
+                "name": "Team Track",
+                "trackSpans": [
+                  "teamtrack"
+                ],
+                "carTypeFilter": "XM"
+              }
+            }
+          },
+          "industry1": {
+            "name": "Borden Ferry Dock",
+            "position":[-208.691223,1.4727478,-695.8266],
+            "usesContract": false,
+            "trackSpans": {
+              "ferry-1": [
+                "Swq4mgldo|a|5.672554",
+                "Swq4mgldo|b|4.379047"
+              ],
+              "ferry-2": [
+                "Swq4myo56|a|17.32607",
+                "Swq4mqlvk|b|2.173088"
+              ],
+              "ferry-3": [
+                "Swq4mqfzi|a|10.43012",
+                "Swq4mx9ro|b|5.718601"
+              ]
+            },
+            "components": {
+              "borden-interchange": {
+                "kind": "Interchange",
+                "name": "MV Abegweit Interchange",
+                "trackSpans": [
+                  "ferry-1",
+                  "ferry-2",
+                  "ferry-3"
+                ],
+                "carTypeFilter": "*"
+              }
+            }
+          }
+        },
+        "reportStation": "ferry"
+      },
+      "kinkora": {
+        "name": "Kinkora",
+        "radius": 500.0,
+        "tagColor": "ffffff",
+        "position":[7331.711,39.706955,7785.40039],
+        "industries": {
+          "kinkora-station": {
+            "name": "Kinkora Station",
+            "position":[7331.711,39.706955,7785.40039],
+            "usesContract": false,
+            "trackSpans": {},
+            "components": {}
+          }
+        }
+      }
+    },
+    "stations": {
+      "albany": {
+        "code": "AL",
+        "name": "Albany",
+        "passengerStop": {
+          "industry": "albany-station",
+          "trackSpans": {
+            "span1": [
+              "Swq4mqjxw|a|39.08942",
+              "Swq4meg08|b|8.014709"
+            ],
+            "span2": [
+              "Swq4mz0ms|a|34.58542",
+              "Swq4m8h6j|a|6.673572"
+            ]
+          },
+          "basePopulation": 50
+        }
+      },
+      "borden": {
+        "code": "BR",
+        "name": "Borden",
+        "passengerStop": {
+          "industry": "borden-station",
+          "trackSpans": {
+            "span1": [
+              "Swq4mryyx|a|13.24042",
+              "Swq4m04fk|a|36.35038"
+            ],
+            "span2": [
+              "Swq4mrjdm|a|37.75185",
+              "Swq4melq3|b|41.02956"
+            ]
+          },
+          "basePopulation": 50
+        }
+      },
+      "carleton": {
+        "code": "CA",
+        "name": "Carleton",
+        "passengerStop": {
+          "industry": "carleton-station",
+          "trackSpans": {
+            "span1": [
+              "Swq4miujs|a|173.8712",
+              "Swq4miujs|b|627.4224"
+            ]
+          },
+          "basePopulation": 50
+        }
+      },
+      "emerald": {
+        "code": "EM",
+        "name": "Emerald",
+        "passengerStop": {
+          "industry": "emerald-station",
+          "trackSpans": {
+            "span1": [
+              "Swq4me88g|b|24.5665",
+              "Swq4m4tnu|a|5.012449"
+            ],
+            "span2": [
+              "Swq4mea7g|a|5.748095",
+              "Swq4muhx6|b|32.66979"
+            ]
+          },
+          "basePopulation": 50
+        }
+      },
+      "ferry": {
+        "code": "BO",
+        "name": "Borden-Carleton Ferry Dock",
+        "passengerStop": {
+          "industry": "industry1",
+          "trackSpans": {
+            "span1": [
+              "Swq4mnix6|b|74.22466",
+              "Swq4mtfl0|a|12.82439"
+            ],
+            "span2": [
+              "Swq4m36jc|a|35.41098",
+              "Swq4mbodv|b|10.6092"
+            ]
+          },
+          "basePopulation": 50
+        }
+      },
+      "kinkora": {
+        "code": "KI",
+        "name": "Kinkora",
+        "passengerStop": {
+          "industry": "kinkora-station",
+          "trackSpans": {
+            "span1": [
+              "Swq4mhw9m|a|6.176654",
+              "Swq4m5cpo|a|4.141939"
+            ],
+            "span2": [
+              "Swq4mxe2u|a|18.5526",
+              "Swq4m71c6|b|55.13268"
+            ]
+          },
+          "basePopulation": 50
+        }
+      }
+    },
+    "lines": {
+      "line1": {
+        "name": "Borden Subdivision",
+        "stations": {
+          "h": {
+            "station": "emerald",
+            "traverseTimeToNext": 450
+          },
+          "n": {
+            "station": "kinkora",
+            "traverseTimeToNext": 450
+          },
+          "r": {
+            "station": "albany",
+            "traverseTimeToNext": 300
+          },
+          "t": {
+            "station": "carleton",
+            "traverseTimeToNext": 150
+          },
+          "tn": {
+            "station": "borden",
+            "traverseTimeToNext": 150
+          },
+          "u": {
+            "station": "ferry"
+          }
+        }
+      }
+    }
+  },
+  "objects": {
+    "HWY10": {
+      "kind": "Prop",
+      "identifier": "rr/linemen-tool-shed",
+      "position":[1304.13977,8.433937,412.011719],
+      "rotation":[0.0,60.6461,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mwdj9"
+    },
+    "albany-agent": {
+      "kind": "Builtin",
+      "builtinId": "station-agent",
+      "params": {
+        "station": "albany"
+      },
+      "position":[4446.5166,40.2830658,3918.67651],
+      "rotation":[0.0,169.2836,0.0],
+      "scale":[3.0,3.0,3.0],
+      "folder": "Fwq4mzg8s"
+    },
+    "albany-station": {
+      "kind": "Prop",
+      "identifier": "rr/station-flag-stop",
+      "position":[4447.378,40.2397575,3921.37817],
+      "rotation":[0.0,324.9085,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mzg8s"
+    },
+    "borden-station": {
+      "kind": "Prop",
+      "identifier": "rr/newport-depot",
+      "position":[-7.529693,6.87856,192.656937],
+      "rotation":[0.0,263.3909,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4m22e4"
+    },
+    "bordenagent": {
+      "kind": "Builtin",
+      "builtinId": "station-agent",
+      "params": {
+        "station": "borden"
+      },
+      "position":[13.9603119,6.879692,198.638214],
+      "rotation":[0.0,167.3202,0.0],
+      "scale":[3.0,3.0,3.0],
+      "folder": "Fwq4m22e4"
+    },
+    "carleton-agent": {
+      "kind": "Builtin",
+      "builtinId": "station-agent",
+      "params": {
+        "station": "carleton"
+      },
+      "position":[2256.658,12.7236977,568.333435],
+      "rotation":[0.0,338.7463,0.0],
+      "scale":[3.0,3.0,3.0],
+      "folder": "Fwq4mty1t"
+    },
+    "carleton-station": {
+      "kind": "Prop",
+      "identifier": "rr/station-flag-stop",
+      "position":[2257.042,12.74034,569.040833],
+      "rotation":[0.0,172.1345,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mty1t"
+    },
+    "creekbridge": {
+      "kind": "Prop",
+      "identifier": "rr/linemen-tool-shed",
+      "position":[3499.56738,25.84394,2082.72754],
+      "rotation":[0.0,173.1028,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mze2d"
+    },
+    "curv": {
+      "kind": "Prop",
+      "identifier": "rr/linemen-tool-shed",
+      "position":[3247.042,14.5562744,890.8535],
+      "rotation":[0.0,26.7741,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mze2d"
+    },
+    "dock": {
+      "kind": "Prop",
+      "identifier": "beigecomputer/ferry-dock",
+      "position":[-243.441238,1.09899426,-652.9651],
+      "rotation":[0.0,226.69,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mwdj9"
+    },
+    "dock-statin": {
+      "kind": "Prop",
+      "identifier": "rr/newport-depot",
+      "position":[-411.638672,4.881503,-432.119354],
+      "rotation":[0.0,146.1162,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mwdj9"
+    },
+    "dockyardagent": {
+      "kind": "Builtin",
+      "builtinId": "station-agent",
+      "params": {
+        "station": "ferry"
+      },
+      "position":[-428.488129,7.69786453,-418.654358],
+      "rotation":[0.0,61.8781,0.0],
+      "scale":[3.0,3.0,3.0],
+      "folder": "Fwq4mwdj9"
+    },
+    "emerald-agent": {
+      "kind": "Builtin",
+      "builtinId": "station-agent",
+      "params": {
+        "station": "emerald"
+      },
+      "position":[11674.3135,37.8090134,12088.3838],
+      "rotation":[0.0,200.9129,0.0],
+      "scale":[3.13282919,2.904154,1.0],
+      "folder": "Fwq4mow5f"
+    },
+    "ferry": {
+      "kind": "Prop",
+      "identifier": "beigecomputer/mv-abegweit",
+      "position":[-194.144852,2.65517426,-700.569946],
+      "rotation":[0.0,226.6896,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mwdj9"
+    },
+    "ferry-shed": {
+      "kind": "Prop",
+      "identifier": "rr/utility-shed",
+      "position":[-264.85788,2.49039,-611.09906],
+      "rotation":[0.0,131.7833,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mwdj9"
+    },
+    "kinkora-agent": {
+      "kind": "Builtin",
+      "builtinId": "station-agent",
+      "params": {
+        "station": "kinkora"
+      },
+      "position":[7342.721,41.3095474,7778.602],
+      "rotation":[0.0,339.565,0.0],
+      "scale":[3.0,3.0,3.0],
+      "folder": "Fwq4mze2d"
+    },
+    "kinkora-station": {
+      "kind": "Prop",
+      "identifier": "rr/station-flag-stop",
+      "position":[7342.14063,40.66755,7776.482],
+      "rotation":[0.0,120.9766,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mze2d"
+    },
+    "prop": {
+      "kind": "Prop",
+      "identifier": "rr/depot-ridgeville",
+      "position":[11671.6,35.4823875,12084.61],
+      "rotation":[0.0,110.7615,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mow5f"
+    },
+    "prop-2": {
+      "kind": "Prop",
+      "identifier": "rr/engine-supply-house",
+      "position":[-427.5637,4.618622,-463.422363],
+      "rotation":[0.0,159.0133,0.0],
+      "scale":[1.0,1.0,1.0]
+    },
+    "rectanglemask": {
+      "kind": "RectangleMask",
+      "sizeX": 25.0,
+      "sizeZ": 300.0,
+      "order": 0,
+      "radius": 2.0,
+      "falloff": 0.0,
+      "flattenHeightmap": true,
+      "maskTargets": {
+        "cutTrees": 0.0
+      },
+      "biomeClass": 0,
+      "position":[-164.552048,-1.84023762,-735.549438],
+      "rotation":[0.0,135.8603,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mwdj9"
+    },
+    "river": {
+      "kind": "Builtin",
+      "builtinId": "river",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              0.0,
+              0.0,
+              -31.4849854
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              0.0,
+              0.0,
+              63.80957
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "width": 500.0,
+        "extendStart": true,
+        "extendEnd": true
+      },
+      "position":[-1.57620239,-0.2843809,-584.2473],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mwdj9"
+    },
+    "road": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "b": {
+            "position": [
+              514.1709,
+              7.04719543,
+              -2189.624
+            ],
+            "rotation": [
+              2.2832036,
+              347.280548,
+              2.67016222E-08
+            ]
+          },
+          "c": {
+            "position": [
+              426.7705,
+              -8.779579,
+              -1802.41113
+            ],
+            "rotation": [
+              2.2832036,
+              347.280548,
+              2.67016222E-08
+            ]
+          },
+          "d": {
+            "position": [
+              368.5547,
+              -10.8193378,
+              -1544.498
+            ],
+            "rotation": [
+              0.0201573372,
+              -12.719429,
+              2.67016222E-08
+            ]
+          },
+          "e": {
+            "position": [
+              310.339844,
+              -8.707027,
+              -1286.583
+            ],
+            "rotation": [
+              -0.683279,
+              347.280579,
+              2.67008815E-08
+            ]
+          },
+          "en": {
+            "position": [
+              219.303711,
+              -3.55819321,
+              -883.264648
+            ],
+            "rotation": [
+              -1.07318687,
+              -12.7195492,
+              2.67008815E-08
+            ]
+          },
+          "f": {
+            "position": [
+              215.080078,
+              -3.43880844,
+              -864.552734
+            ],
+            "rotation": [
+              -1.46307945,
+              -12.7195921,
+              2.67008815E-08
+            ]
+          },
+          "g": {
+            "position": [
+              213.37793,
+              -3.37626266,
+              -857.0117
+            ],
+            "rotation": [
+              357.7571,
+              -12.719451,
+              2.67008815E-08
+            ]
+          },
+          "i": {
+            "position": [
+              180.735352,
+              3.39356232,
+              -712.3916
+            ],
+            "rotation": [
+              357.7571,
+              347.280579,
+              2.67008815E-08
+            ]
+          },
+          "r": {
+            "position": [
+              0.0,
+              0.0,
+              20.0
+            ],
+            "rotation": [
+              0.0,
+              345.6042,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              -4.97265625,
+              -2.12096786,
+              39.37207
+            ],
+            "rotation": [
+              0.0,
+              345.6042,
+              0.0
+            ]
+          }
+        },
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[11516.7139,39.1044159,12934.8506],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mow5f"
+    },
+    "road-2": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              16.6054688,
+              -0.673316956,
+              -20.0
+            ],
+            "rotation": [
+              9.604954E-07,
+              286.272369,
+              1.20913017
+            ]
+          },
+          "n": {
+            "position": [
+              -96.66406,
+              -0.8647766,
+              14.8476563
+            ],
+            "rotation": [
+              0.0,
+              290.009277,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              -211.15332,
+              -0.374732971,
+              49.9335938
+            ],
+            "rotation": [
+              0.0,
+              283.618378,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              -737.5664,
+              -2.08201981,
+              -27.8222656
+            ],
+            "rotation": [
+              0.0,
+              257.179443,
+              0.0
+            ]
+          },
+          "x": {
+            "position": [
+              -826.9502,
+              -6.94068527,
+              -48.1640625
+            ],
+            "rotation": [
+              0.0,
+              -102.820511,
+              0.0
+            ]
+          },
+          "y": {
+            "position": [
+              -1485.85547,
+              -2.6853447,
+              -198.111328
+            ],
+            "rotation": [
+              0.0,
+              257.179443,
+              0.0
+            ]
+          },
+          "z": {
+            "position": [
+              -1505.35645,
+              -3.33868027,
+              -202.548828
+            ],
+            "rotation": [
+              0.0,
+              257.179443,
+              0.0
+            ]
+          }
+        },
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[11719.3447,36.1985855,12071.5332],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mow5f"
+    },
+    "road-3": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              -65.15845,
+              1.95687866,
+              3.857666
+            ],
+            "rotation": [
+              0.0,
+              75.44679,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              126.781494,
+              -2.31625748,
+              46.5239258
+            ],
+            "rotation": [
+              0.0,
+              79.49462,
+              0.0
+            ]
+          },
+          "u": {
+            "position": [
+              288.234619,
+              -7.662243,
+              44.703125
+            ],
+            "rotation": [
+              0.0,
+              101.1897,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              450.684326,
+              -9.328037,
+              12.9482422
+            ],
+            "rotation": [
+              0.0,
+              96.6926956,
+              0.0
+            ]
+          },
+          "y": {
+            "position": [
+              521.719,
+              -9.215626,
+              4.612793
+            ],
+            "rotation": [
+              0.0,
+              96.6926956,
+              0.0
+            ]
+          },
+          "z": {
+            "position": [
+              760.4812,
+              -8.169582,
+              -23.4042969
+            ],
+            "rotation": [
+              0.0,
+              96.6926956,
+              0.0
+            ]
+          }
+        },
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[3658.8645,47.6980438,3739.87817],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mzg8s"
+    },
+    "road-4": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              1.02246094,
+              0.0,
+              -14.9853516
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "n": {
+            "position": [
+              22.6293945,
+              1.338726,
+              11.8723145
+            ],
+            "rotation": [
+              0.0,
+              56.8819542,
+              0.0
+            ]
+          },
+          "p": {
+            "position": [
+              339.489746,
+              5.044132,
+              219.173584
+            ],
+            "rotation": [
+              0.0,
+              56.9364,
+              0.0
+            ]
+          },
+          "q": {
+            "position": [
+              498.527832,
+              5.644417,
+              321.874023
+            ],
+            "rotation": [
+              0.0,
+              57.46775,
+              0.0
+            ]
+          },
+          "qh": {
+            "position": [
+              623.098145,
+              4.24938965,
+              381.562
+            ],
+            "rotation": [
+              0.0,
+              73.17221,
+              0.0
+            ]
+          },
+          "qn": {
+            "position": [
+              759.9541,
+              3.868019,
+              408.7173
+            ],
+            "rotation": [
+              0.0,
+              81.15593,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              1008.20752,
+              6.08914948,
+              485.668457
+            ],
+            "rotation": [
+              0.0,
+              57.93778,
+              0.0
+            ]
+          }
+        },
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[4228.01025,36.95778,3755.39355],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mzg8s"
+    },
+    "road-5": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              61.1655273,
+              0.0,
+              -252.6023
+            ],
+            "rotation": [
+              0.0,
+              349.8414,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              -31.8051758,
+              0.0,
+              144.459961
+            ],
+            "rotation": [
+              0.0,
+              345.665131,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              -84.5185547,
+              -1.12833023,
+              350.739746
+            ],
+            "rotation": [
+              0.0,
+              345.665131,
+              0.0
+            ]
+          },
+          "y": {
+            "position": [
+              -234.166992,
+              -2.361721,
+              967.542
+            ],
+            "rotation": [
+              0.0,
+              345.665131,
+              0.0
+            ]
+          },
+          "z": {
+            "position": [
+              -342.214355,
+              -5.609646,
+              1390.355
+            ],
+            "rotation": [
+              0.0,
+              345.665131,
+              0.0
+            ]
+          }
+        },
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[5268.104,43.4389267,4097.26758],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mzg8s"
+    }
+  },
+  "spawns": {
+    "spawn1": {
+      "position":[-265.834625,3.00099564,-579.001648],
+      "rotation":[0.0,232.6945,0.0],
+      "folder": "Fwq4mwdj9"
+    }
+  },
+  "folders": {
+    "Fwq4m22e4": {
+      "name": "Borden"
+    },
+    "Fwq4mow5f": {
+      "name": "Emerald Junction"
+    },
+    "Fwq4mty1t": {
+      "name": "Carleton"
+    },
+    "Fwq4mwdj9": {
+      "name": "Dockyard"
+    },
+    "Fwq4mze2d": {
+      "name": "Kinkora"
+    },
+    "Fwq4mzg8s": {
+      "name": "Albany"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "identifier": "beigecomputer/pei-rail",
+  "name": "Prince Edward Island",
+  "author": "coneypylon",
+  "version": "0.0.1",
+  "url": "",
+  "description": "An 80% accurate rendition of PEI rail operations in the transition era.",
+  "license": "CC BY-SA",
+  "dependencies": {
+    "required": [
+      "rr/game >=0.6.0"
+    ]
+  }
+}
