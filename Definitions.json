@@ -30,10 +30,10 @@
         "components": {}
       }
     },
-        {
+    {
       "identifier": "nboyko/peihorber",
       "metadata": {
-        "name": "nboyko/peihorber",
+        "name": "beigecomputer/pei",
         "description": "A new item",
         "tags": [],
         "credits": ""
@@ -43,7 +43,8 @@
         "mapData": "./Map.json",
         "terrainTileSets": [
           "nboyko/peitest-terrain"
-        ]
+        ],
+        "components": {}
       }
     },
     {
