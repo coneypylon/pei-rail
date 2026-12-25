@@ -65,13 +65,43 @@
       "identifier": "beigecomputer/oiltank",
       "metadata": {
         "name": "beigecomputer/oiltank",
-        "description": "Oil Tank (30m Radius)",
+        "description": "Oil Tank (30m, white)",
         "tags": [],
         "credits": ""
       },
       "definition": {
         "kind": "Prop",
-        "modelIdentifier": "./oiltank.prefab",
+        "modelIdentifier": "./oiltank30white.prefab",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "beigecomputer/oiltank8m",
+      "metadata": {
+        "name": "beigecomputer/oiltank8m",
+        "description": "Oil Tank (8m, white)",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./oiltank8white.prefab",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "beigecomputer/oiltank8mdark",
+      "metadata": {
+        "name": "beigecomputer/oiltank8mdark",
+        "description": "Oil Tank (8m, dark)",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./oiltank8mdark.prefab",
         "cullingRadius": 50,
         "components": {}
       }
