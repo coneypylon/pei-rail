@@ -105,6 +105,111 @@
         "cullingRadius": 50,
         "components": {}
       }
+    },
+    {
+      "identifier": "beigecomputer/cmhc-47-18-yellow",
+      "metadata": {
+        "name": "beigecomputer/cmhc-47-18-mirrored-yellow",
+        "description": "CMHC Plan 47-18 (Yellow, Mirrored)",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./CMHC-47-18_mirrored_yellow.prefab",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "beigecomputer/cmhc-47-18yellow",
+      "metadata": {
+        "name": "beigecomputer/cmhc-47-18yellow",
+        "description": "CMHC 47-18 (Yellow)",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./CMHC-47-18_yellow.prefab",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "beigecomputer/cmhc-47-18blue",
+      "metadata": {
+        "name": "beigecomputer/cmhc-47-18blue",
+        "description": "CMHC 47-18 (Blue)",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./CMHC-47-18_blue.prefab",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "beigecomputer/cmhc-47-18red",
+      "metadata": {
+        "name": "beigecomputer/cmhc-47-18red",
+        "description": "CMHC 47-18 (Red)",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./CMHC-47-18_red",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "beigecomputer/cmhc-47-18grey",
+      "metadata": {
+        "name": "beigecomputer/cmhc-47-18grey",
+        "description": "CMHC-47-18 (Grey)",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./CMHC-47-18_grey.prefab",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "beigecomputer/cmhc-47-fishing-yellow",
+      "metadata": {
+        "name": "beigecomputer/cmhc-47-fishing-yellow",
+        "description": "Maritime House (Yellow)",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./Fishing House.prefab",
+        "cullingRadius": 50,
+        "components": {}
+      }
+    },
+    {
+      "identifier": "beigecomputer/emerald-station",
+      "metadata": {
+        "name": "beigecomputer/emerald-station",
+        "description": "Emerald Station",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Prop",
+        "modelIdentifier": "./emerald-station",
+        "cullingRadius": 50,
+        "components": {}
+      }
     }
   ]
 }
