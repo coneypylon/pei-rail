@@ -171,6 +171,10 @@
         "position":[23047.7617,62.924,10480.8008],
         "rotation":[0.0,140.0401,0.0]
       },
+      "N6kn52l8b": {
+        "position":[7344.931,40.724,7783.186],
+        "rotation":[-0.4317,205.6373,0.0]
+      },
       "N6kn52olv": {
         "position":[44308.83,2.329,-2052.87],
         "rotation":[0.0,31.3663,0.0]
@@ -327,6 +331,10 @@
         "position":[44864.2266,4.133,-721.418],
         "rotation":[-0.0339,14.519,0.2722]
       },
+      "N6kn5530j": {
+        "position":[6564.393,29.566,13602.1533],
+        "rotation":[0.0,109.3831,0.0]
+      },
       "N6kn559mf": {
         "position":[44524.8867,3.652,-1825.163],
         "rotation":[-0.0052,210.5386,-0.0025]
@@ -412,8 +420,8 @@
         "rotation":[0.0,222.767,0.0]
       },
       "N6kn56fav": {
-        "position":[7319.803,40.685,7737.938],
-        "rotation":[1.0295,28.0109,-0.9738]
+        "position":[7317.105,40.739,7739.123],
+        "rotation":[-0.4974,205.4649,0.0]
       },
       "N6kn56gv0": {
         "position":[44616.04,3.473,-1688.479],
@@ -667,10 +675,6 @@
         "position":[25157.5859,32.579,10650.9219],
         "rotation":[0.0,69.1782,0.0]
       },
-      "N6kn59qqj": {
-        "position":[7986.109,32.161,8696.001],
-        "rotation":[0.0,44.4234,0.0112]
-      },
       "N6kn59s2d": {
         "position":[41811.4648,48.943,5170.164],
         "rotation":[0.3383,311.3818,0.0319]
@@ -750,6 +754,10 @@
       "N6kn5b6nm": {
         "position":[-260.093,5.323,213.341],
         "rotation":[0.0,260.3979,0.0]
+      },
+      "N6kn5b7t3": {
+        "position":[7900.896,34.299,8376.946],
+        "rotation":[-0.2772,231.2809,0.0]
       },
       "N6kn5b8rt": {
         "position":[44313.83,2.329,-2073.485],
@@ -922,6 +930,10 @@
       "N6kn5dyi7": {
         "position":[44311.43,2.329,-2048.601],
         "rotation":[0.0,31.3663,0.0]
+      },
+      "N6kn5e21u": {
+        "position":[8076.444,37.568,12902.7021],
+        "rotation":[0.0745,297.6708,0.0]
       },
       "N6kn5e5fk": {
         "position":[-225.829,5.323,215.654],
@@ -1211,6 +1223,10 @@
         "position":[26969.0977,29.117,10883.1826],
         "rotation":[0.0,125.0687,0.0]
       },
+      "N6kn5jc14": {
+        "position":[7365.797,40.445,7813.874],
+        "rotation":[0.437,25.6633,-0.0033]
+      },
       "N6kn5jc2f": {
         "position":[-255.458,5.323,220.355],
         "rotation":[0.0,279.017,0.0]
@@ -1230,6 +1246,10 @@
       "N6kn5jf8f": {
         "position":[44491.98,2.858,-1679.598],
         "rotation":[0.0,218.4969,0.0]
+      },
+      "N6kn5jg0h": {
+        "position":[8859.629,36.359,12556.53],
+        "rotation":[0.0,86.6678,0.0]
       },
       "N6kn5jg8v": {
         "position":[44420.3125,3.277,-1915.941],
@@ -1323,6 +1343,10 @@
         "position":[11658.083,35.377,12117.9521],
         "rotation":[0.0,108.5202,0.0]
       },
+      "N6kn5km9v": {
+        "position":[6154.797,33.98,13833.3535],
+        "rotation":[0.0,158.6286,0.0]
+      },
       "N6kn5kmxv": {
         "position":[11694.3359,35.54,12093.3281],
         "rotation":[-0.7891,126.4808,-0.0403]
@@ -1402,6 +1426,10 @@
       "N6kn5lsgf": {
         "position":[44168.2227,3.303,-2371.918],
         "rotation":[0.0,137.8922,0.0]
+      },
+      "N6kn5lyz1": {
+        "position":[9365.486,35.264,12620.3643],
+        "rotation":[0.0,86.6678,0.0]
       },
       "N6kn5lzks": {
         "position":[14872.9775,37.707,11685.1035],
@@ -1559,6 +1587,10 @@
         "position":[42392.0547,28.933,3313.826],
         "rotation":[0.9517,160.3665,0.0]
       },
+      "N6kn5oxcq": {
+        "position":[7391.816,39.886,7876.559],
+        "rotation":[-0.5142,206.7465,0.0211]
+      },
       "N6kn5oy4r": {
         "position":[27355.6484,46.622,9337.456],
         "rotation":[-0.7045,194.478,0.0]
@@ -1623,6 +1655,10 @@
         "position":[11725.9854,35.895,12079.1855],
         "rotation":[0.0,126.7572,0.0]
       },
+      "N6kn5q103": {
+        "position":[7037.077,26.781,13496.4727],
+        "rotation":[0.0,118.0527,0.0]
+      },
       "N6kn5q525": {
         "position":[44532.4961,6.108,-1582.777],
         "rotation":[0.0,212.8661,0.0]
@@ -1647,6 +1683,10 @@
         "position":[44712.02,4.33,-1476.748],
         "rotation":[0.0,32.0551,0.0]
       },
+      "N6kn5qbj5": {
+        "position":[7510.614,37.178,8048.189],
+        "rotation":[0.6327,39.0407,0.0122]
+      },
       "N6kn5qdy8": {
         "position":[44461.08,3.667,-1932.797],
         "rotation":[-0.0073,199.9329,-0.0026]
@@ -1666,6 +1706,10 @@
       "N6kn5qi6c": {
         "position":[44286.44,2.329,-2069.213],
         "rotation":[0.0,256.3663,0.0]
+      },
+      "N6kn5qofz": {
+        "position":[7408.917,39.565,7919.875],
+        "rotation":[-0.533,210.544,0.358]
       },
       "N6kn5qplk": {
         "position":[44346.62,3.293,-2046.421],
@@ -1847,6 +1891,10 @@
         "position":[44606.8828,3.658,-1515.252],
         "rotation":[0.0,177.5755,0.0]
       },
+      "N6kn5sssn": {
+        "position":[7483.766,37.437,8031.434],
+        "rotation":[-0.584,219.8662,0.267]
+      },
       "N6kn5st63": {
         "position":[-227.02,5.323,224.28],
         "rotation":[0.0,65.267,0.0]
@@ -1891,6 +1939,10 @@
         "position":[44463.07,3.664,-1912.173],
         "rotation":[-0.0059,220.3656,0.0]
       },
+      "N6kn5tait": {
+        "position":[7507.373,37.096,8052.637],
+        "rotation":[-0.584,219.8662,0.267]
+      },
       "N6kn5tasc": {
         "position":[15039.7529,39.441,11674.8418],
         "rotation":[-0.5626,95.4352,0.0]
@@ -1906,6 +1958,10 @@
       "N6kn5te7y": {
         "position":[41714.12,49.827,5071.663],
         "rotation":[0.0,15.7587,0.0]
+      },
+      "N6kn5tg2d": {
+        "position":[7693.144,35.627,13104.832],
+        "rotation":[0.0,118.0527,0.0]
       },
       "N6kn5tgkt": {
         "position":[44858.9844,4.33,-1257.062],
@@ -2131,6 +2187,10 @@
         "position":[44309.8633,2.329,-2077.792],
         "rotation":[0.0,143.8663,0.0]
       },
+      "N6kn5wl2k": {
+        "position":[8459.749,36.359,12700.5713],
+        "rotation":[0.0,118.0527,0.0]
+      },
       "N6kn5wmpt": {
         "position":[44411.8477,3.662,-1961.297],
         "rotation":[-0.0059,220.0092,-0.0049]
@@ -2178,6 +2238,10 @@
       "N6kn5xao5": {
         "position":[4400.826,39.982,3894.132],
         "rotation":[0.0636,54.7023,-0.0019]
+      },
+      "N6kn5xb9a": {
+        "position":[7378.932,40.218,7840.619],
+        "rotation":[-0.437,206.0987,0.0]
       },
       "N6kn5xc2n": {
         "position":[40245.69,42.985,4759.928],
@@ -2279,6 +2343,10 @@
         "position":[28204.1523,92.833,5922.242],
         "rotation":[0.0,114.5924,0.0]
       },
+      "N6kn5ytwf": {
+        "position":[7352.549,35.627,13284.5107],
+        "rotation":[0.0,118.0527,0.0]
+      },
       "N6kn5yvch": {
         "position":[42375.4922,25.547,3094.647],
         "rotation":[-0.6143,351.3312,0.0]
@@ -2289,7 +2357,7 @@
       },
       "N6kn5yys8": {
         "position":[7283.672,41.414,7668.918],
-        "rotation":[0.9403,22.9874,-1.0602]
+        "rotation":[0.4974,25.4649,0.0]
       },
       "N6kn5yywr": {
         "position":[44315.84,2.329,-2067.99],
@@ -2546,8 +2614,8 @@
         "rotation":[0.0,160.3463,0.0]
       },
       "Nwq4m9bgr": {
-        "position":[7577.731,36.303,8117.865],
-        "rotation":[-0.5213,216.5864,0.0]
+        "position":[7723.29,35.401,8234.56],
+        "rotation":[0.2772,51.2809,0.0]
       },
       "Nwq4m9ezo": {
         "position":[-321.295,3.434,-572.471],
@@ -2597,10 +2665,6 @@
       "Nwq4ma9j2": {
         "position":[7037.481,38.914,5764.349],
         "rotation":[-0.2365,233.4018,0.0]
-      },
-      "Nwq4maz0l": {
-        "position":[7707.115,35.323,8371.374],
-        "rotation":[-0.2921,216.5864,0.0]
       },
       "Nwq4mb4bu": {
         "position":[253.705,8.778,268.472],
@@ -2659,8 +2723,8 @@
         "rotation":[-0.4363,356.7654,0.0914]
       },
       "Nwq4md2qb": {
-        "position":[7868.155,33.576,8561.584],
-        "rotation":[-0.1649,216.5864,0.0]
+        "position":[7988.98,33.576,8480.351],
+        "rotation":[0.0,23.1151,0.0]
       },
       "Nwq4md7aw": {
         "position":[439.751,10.045,262.863],
@@ -2680,7 +2744,7 @@
       },
       "Nwq4mdr4z": {
         "position":[7295.272,41.683,7667.681],
-        "rotation":[0.0,210.0181,0.0]
+        "rotation":[0.437,26.0987,0.0]
       },
       "Nwq4me1kj": {
         "position":[7268.741,42.085,7557.314],
@@ -2758,7 +2822,7 @@
       },
       "Nwq4mh4md": {
         "position":[7292.16,41.434,7673.247],
-        "rotation":[0.0,29.1758,-1.2751]
+        "rotation":[0.4317,25.6374,0.0]
       },
       "Nwq4mhdis": {
         "position":[12684.0693,39.801,11551.8945],
@@ -2842,8 +2906,8 @@
         "rotation":[-0.3777,73.1404,-0.8369]
       },
       "Nwq4mk5kh": {
-        "position":[7428.32,40.341,7897.957],
-        "rotation":[0.0,211.0612,0.0]
+        "position":[7637.173,35.879,8167.664],
+        "rotation":[-0.2656,231.6851,-0.0057]
       },
       "Nwq4mk767": {
         "position":[197.349,8.283,239.04],
@@ -2890,8 +2954,8 @@
         "rotation":[0.0,136.4269,0.0]
       },
       "Nwq4mlwhu": {
-        "position":[7394.668,40.56,7851.784],
-        "rotation":[0.2365,31.5037,-1.274]
+        "position":[7585.424,36.186,8132.934],
+        "rotation":[0.3329,48.2979,-0.0451]
       },
       "Nwq4mlzhh": {
         "position":[-470.714,8.1,-19.57],
@@ -3072,8 +3136,8 @@
         "rotation":[0.2567,242.4074,-0.276]
       },
       "Nwq4mtfq2": {
-        "position":[8105.929,33.576,8828.569],
-        "rotation":[0.6133,216.5864,0.0]
+        "position":[8132.733,33.576,8817.128],
+        "rotation":[0.0,203.1151,0.0]
       },
       "Nwq4mtp9r": {
         "position":[-271.127,2.737,-622.706],
@@ -3160,7 +3224,7 @@
         "rotation":[-0.2524,253.9708,0.0194]
       },
       "Nwq4mxj1s": {
-        "position":[10269.8525,34.042,12137.06],
+        "position":[10483.84,38.82,12172.6934],
         "rotation":[0.0,80.4185,0.0]
       },
       "Nwq4mxozu": {
@@ -3275,6 +3339,11 @@
         "b": "N6kn5bgof",
         "groupId": ""
       },
+      "S6kn50mcn": {
+        "a": "N6kn5q103",
+        "b": "N6kn5530j",
+        "groupId": ""
+      },
       "S6kn50ml2": {
         "a": "Nwq4mxq9i",
         "b": "N6kn50nkj",
@@ -3314,6 +3383,11 @@
       "S6kn50wu2": {
         "a": "N6kn5bgof",
         "b": "N6kn552yp",
+        "groupId": ""
+      },
+      "S6kn50xwv": {
+        "a": "N6kn5e21u",
+        "b": "N6kn5tg2d",
         "groupId": ""
       },
       "S6kn50yv7": {
@@ -3370,12 +3444,6 @@
         "b": "N6kn5bngr",
         "groupId": ""
       },
-      "S6kn51e2z": {
-        "a": "Nwq4md2qb",
-        "b": "N6kn59qqj",
-        "groupId": "Borden Subdivision",
-        "speedLimit": 50
-      },
       "S6kn51gwx": {
         "a": "N6kn52v7k",
         "b": "N6kn5qexs",
@@ -3390,6 +3458,12 @@
         "a": "N6kn5sv49",
         "b": "N6kn5pui8",
         "groupId": "Kensington Subdivision",
+        "speedLimit": 50
+      },
+      "S6kn51o12": {
+        "a": "N6kn5jc14",
+        "b": "N6kn5xb9a",
+        "groupId": "Borden Subdivision",
         "speedLimit": 50
       },
       "S6kn51pom": {
@@ -3678,6 +3752,12 @@
         "b": "N6kn5q770",
         "groupId": "Kensington Subdivision"
       },
+      "S6kn54mu4": {
+        "a": "N6kn5qbj5",
+        "b": "Nwq4mk5kh",
+        "groupId": "Borden Subdivision",
+        "speedLimit": 50
+      },
       "S6kn54olm": {
         "a": "N6kn50tul",
         "b": "N6kn5x9lh",
@@ -3754,6 +3834,10 @@
         "a": "N6kn5zgsd",
         "b": "N6kn572o6",
         "groupId": "Kensington Subdivision"
+      },
+      "S6kn55jbm": {
+        "a": "N6kn5xb9a",
+        "b": "N6kn5oxcq"
       },
       "S6kn55joh": {
         "a": "N6kn59wix",
@@ -3909,6 +3993,12 @@
         "groupId": "Kensington Subdivision",
         "speedLimit": 50
       },
+      "S6kn57x86": {
+        "a": "Nwq4mdr4z",
+        "b": "N6kn5jc14",
+        "groupId": "Borden Subdivision",
+        "speedLimit": 50
+      },
       "S6kn57yfs": {
         "a": "N6kn5g4fb",
         "b": "N6kn5rd5v",
@@ -3995,6 +4085,17 @@
         "a": "N6kn5741e",
         "b": "N6kn5f3b6",
         "groupId": "Kensington Subdivision",
+        "speedLimit": 50
+      },
+      "S6kn58uop": {
+        "a": "N6kn5sssn",
+        "b": "N6kn5qofz",
+        "groupId": "Borden Subdivision"
+      },
+      "S6kn58wma": {
+        "a": "Nwq4m9bgr",
+        "b": "N6kn5b7t3",
+        "groupId": "Borden Subdivision",
         "speedLimit": 50
       },
       "S6kn59010": {
@@ -4234,6 +4335,11 @@
         "groupId": "Kensington Subdivision",
         "speedLimit": 50
       },
+      "S6kn5blhp": {
+        "a": "N6kn5ytwf",
+        "b": "N6kn5q103",
+        "groupId": ""
+      },
       "S6kn5bltk": {
         "a": "N6kn562lt",
         "b": "N6kn5bw09",
@@ -4397,6 +4503,17 @@
         "groupId": "Kensington Subdivision",
         "speedLimit": 50
       },
+      "S6kn5ctt9": {
+        "a": "N6kn5530j",
+        "b": "N6kn5km9v",
+        "groupId": ""
+      },
+      "S6kn5ctzo": {
+        "a": "N6kn5xb9a",
+        "b": "N6kn5qbj5",
+        "groupId": "Borden Subdivision",
+        "speedLimit": 50
+      },
       "S6kn5cuee": {
         "a": "N6kn5ea3y",
         "b": "N6kn5jinj",
@@ -4434,6 +4551,12 @@
         "a": "N6kn5zfd1",
         "b": "N6kn562lt",
         "groupId": ""
+      },
+      "S6kn5d5um": {
+        "a": "Nwq4md2qb",
+        "b": "Nwq4mtfq2",
+        "groupId": "Borden Subdivision",
+        "speedLimit": 50
       },
       "S6kn5d5z8": {
         "a": "N6kn5nzef",
@@ -4586,12 +4709,6 @@
         "b": "N6kn5oooc",
         "groupId": "Kensington Subdivision"
       },
-      "S6kn5ezh2": {
-        "a": "N6kn59qqj",
-        "b": "Nwq4mtfq2",
-        "groupId": "Borden Subdivision",
-        "speedLimit": 50
-      },
       "S6kn5f1qt": {
         "a": "N6kn5qzxq",
         "b": "N6kn5jjn6",
@@ -4614,6 +4731,11 @@
         "b": "N6kn59dru",
         "groupId": "Kensington Subdivision",
         "speedLimit": 50
+      },
+      "S6kn5fc7n": {
+        "a": "N6kn5lyz1",
+        "b": "N6kn5jg0h",
+        "groupId": ""
       },
       "S6kn5fdd4": {
         "a": "N6kn5ak3u",
@@ -4973,6 +5095,10 @@
         "b": "N6kn5wbod",
         "groupId": ""
       },
+      "S6kn5iowi": {
+        "a": "N6kn5jc14",
+        "b": "N6kn52l8b"
+      },
       "S6kn5iuk3": {
         "a": "N6kn5zz58",
         "b": "N6kn5cet1",
@@ -5310,6 +5436,16 @@
         "b": "N6kn5hf1j",
         "groupId": "Kensington Subdivision"
       },
+      "S6kn5naa3": {
+        "a": "Nwq4mlwhu",
+        "b": "N6kn5tait",
+        "groupId": "Borden Subdivision"
+      },
+      "S6kn5naii": {
+        "a": "N6kn5wl2k",
+        "b": "N6kn5e21u",
+        "groupId": ""
+      },
       "S6kn5nbfs": {
         "a": "N6kn58oee",
         "b": "N6kn5voqj",
@@ -5411,6 +5547,16 @@
         "b": "Nwq4mezef",
         "groupId": "Borden Subdivision",
         "speedLimit": 50
+      },
+      "S6kn5ok1g": {
+        "a": "N6kn5tait",
+        "b": "N6kn5oxcq",
+        "groupId": "Borden Subdivision"
+      },
+      "S6kn5okgg": {
+        "a": "N6kn5tait",
+        "b": "N6kn5sssn",
+        "groupId": "Borden Subdivision"
       },
       "S6kn5old1": {
         "a": "N6kn5hmav",
@@ -5538,6 +5684,12 @@
         "b": "N6kn51lrl",
         "groupId": ""
       },
+      "S6kn5q1o6": {
+        "a": "N6kn5b7t3",
+        "b": "Nwq4md2qb",
+        "groupId": "Borden Subdivision",
+        "speedLimit": 50
+      },
       "S6kn5q1tk": {
         "a": "N6kn5g4bt",
         "b": "N6kn5y8w9",
@@ -5660,6 +5812,11 @@
         "b": "N6kn58uue",
         "groupId": "Kensington Subdivision",
         "speedLimit": 50
+      },
+      "S6kn5rjwu": {
+        "a": "N6kn5tg2d",
+        "b": "N6kn5ytwf",
+        "groupId": ""
       },
       "S6kn5rn4p": {
         "a": "N6kn5jinj",
@@ -6072,6 +6229,11 @@
         "b": "N6kn5ma58",
         "groupId": "Kensington Subdivision"
       },
+      "S6kn5vy6l": {
+        "a": "Nwq4mxj1s",
+        "b": "N6kn5lyz1",
+        "groupId": ""
+      },
       "S6kn5vyp0": {
         "a": "N6kn51h0t",
         "b": "N6kn52hoy",
@@ -6120,6 +6282,11 @@
         "b": "N6kn5sa6u",
         "groupId": ""
       },
+      "S6kn5wged": {
+        "a": "N6kn52l8b",
+        "b": "Nwq4mh4md",
+        "groupId": "Borden Subdivision"
+      },
       "S6kn5wglj": {
         "a": "N6kn5i9j4",
         "b": "N6kn5t0eh",
@@ -6134,6 +6301,11 @@
       "S6kn5ws6k": {
         "a": "N6kn5lrlu",
         "b": "N6kn595c6",
+        "groupId": ""
+      },
+      "S6kn5wsxo": {
+        "a": "N6kn5jg0h",
+        "b": "N6kn5wl2k",
         "groupId": ""
       },
       "S6kn5x3xy": {
@@ -6575,12 +6747,6 @@
         "groupId": "",
         "flags": 16
       },
-      "Swq4m71c6": {
-        "a": "Nwq4mdr4z",
-        "b": "Nwq4mk5kh",
-        "groupId": "Borden Subdivision",
-        "speedLimit": 50
-      },
       "Swq4m7216": {
         "a": "Nwq4mr6ng",
         "b": "Nwq4mb4bu",
@@ -6798,12 +6964,6 @@
         "b": "Nwq4m375l",
         "groupId": ""
       },
-      "Swq4mch1u": {
-        "a": "Nwq4m9bgr",
-        "b": "Nwq4maz0l",
-        "groupId": "Borden Subdivision",
-        "speedLimit": 50
-      },
       "Swq4mcl0s": {
         "a": "Nwq4m9lia",
         "b": "Nwq4m9ssd",
@@ -6859,12 +7019,6 @@
         "a": "Nwq4mga0n",
         "b": "Nwq4m9m5e",
         "groupId": "Kensington Subdivision"
-      },
-      "Swq4meer5": {
-        "a": "Nwq4maz0l",
-        "b": "Nwq4md2qb",
-        "groupId": "Borden Subdivision",
-        "speedLimit": 50
       },
       "Swq4melq3": {
         "a": "Nwq4meiv4",
@@ -6977,11 +7131,6 @@
         "b": "Nwq4mnqah",
         "groupId": "",
         "flags": 16
-      },
-      "Swq4mhw9m": {
-        "a": "Nwq4mlwhu",
-        "b": "Nwq4mh4md",
-        "groupId": "Borden Subdivision"
       },
       "Swq4mi0f7": {
         "a": "Nwq4m6fek",
@@ -8660,8 +8809,47 @@
             "usesContract": false,
             "trackSpans": {},
             "components": {}
+          },
+          "fredwares": {
+            "name": "Fredericton Warehouse",
+            "position":[20745.0273,93.41431,11856.4014],
+            "usesContract": false,
+            "trackSpans": {
+              "span1": [
+                "S6kn5qtqv|b|197.4813",
+                "S6kn503gb|a|39.26664"
+              ]
+            },
+            "components": {
+              "fredwares": {
+                "kind": "TeamTrack",
+                "idealCars": 2.0,
+                "profileEntries": [
+                  {
+                    "tag": null,
+                    "export": false,
+                    "loadId": "rr/boxcar-furniture",
+                    "loadingTime": 2.0,
+                    "carTypeFilter": "XM"
+                  },
+                  {
+                    "tag": null,
+                    "export": false,
+                    "loadId": "rr/farming-machinery",
+                    "loadingTime": 5.0,
+                    "carTypeFilter": "FM"
+                  }
+                ],
+                "name": "Fredericton Warehouse",
+                "trackSpans": [
+                  "span1"
+                ],
+                "carTypeFilter": "XM,FM"
+              }
+            }
           }
-        }
+        },
+        "reportStation": "fredericton"
       },
       "hunter-river": {
         "name": "Hunter River",
@@ -8786,8 +8974,8 @@
             "usesContract": false,
             "trackSpans": {
               "span1": [
-                "Swq4m71c6|b|206.9566",
-                "Swq4m71c6|a|36.08677"
+                "Swq4mxe2u|a|16.86082",
+                "S6kn57x86|b|32.34061"
               ]
             },
             "components": {
@@ -8813,8 +9001,63 @@
             "usesContract": false,
             "trackSpans": {},
             "components": {}
+          },
+          "kinkorafreight": {
+            "name": "Kinkora Freight Forwarding",
+            "position":[7445.053,38.9491043,8000.077],
+            "usesContract": true,
+            "trackSpans": {
+              "span1": [
+                "S6kn58uop|a|28.02552",
+                "S6kn58uop|b|71.07264"
+              ]
+            },
+            "components": {
+              "kinkorafreightload": {
+                "kind": "IndustryLoader",
+                "carLoadRate": 200000.0,
+                "orderAwayLoaded": true,
+                "loadId": "rr/boxcar-generic",
+                "productionRate": 50000.0,
+                "maxStorage": 100000.0,
+                "orderEmpties": true,
+                "name": "Kinkora Freight Forwarding",
+                "trackSpans": [
+                  "span1"
+                ],
+                "carTypeFilter": "XM"
+              }
+            }
+          },
+          "kinkorawarehouse": {
+            "name": "Kinkora Warehouse",
+            "position":[7411.48633,38.97882,7937.682],
+            "usesContract": true,
+            "trackSpans": {
+              "span1": [
+                "S6kn58uop|a|81.25225",
+                "S6kn58uop|b|2.899063"
+              ]
+            },
+            "components": {
+              "industryunloader": {
+                "kind": "IndustryUnloader",
+                "loadId": "rr/farming-supplies",
+                "carUnloadRate": 1000000.0,
+                "storageConsumptionRate": 150000.0,
+                "maxStorage": 400000.0,
+                "orderAwayEmpties": true,
+                "orderLoads": true,
+                "name": "Kinkora Warehouse",
+                "trackSpans": [
+                  "span1"
+                ],
+                "carTypeFilter": "XM"
+              }
+            }
           }
-        }
+        },
+        "reportStation": "kinkora"
       },
       "milton": {
         "name": "Milton",
@@ -9127,7 +9370,7 @@
           "trackSpans": {
             "span2": [
               "S6kn5r5nj|a|25.4426",
-              "Swq4mhw9m|a|6.962817"
+              "S6kn5wged|a|5.642873"
             ]
           },
           "basePopulation": 50
@@ -9704,9 +9947,9 @@
     },
     "dock-statin": {
       "kind": "Prop",
-      "identifier": "rr/newport-depot",
-      "position":[-411.638672,4.881503,-432.119354],
-      "rotation":[0.0,146.1162,0.0],
+      "identifier": "beigecomputer/emerald-station",
+      "position":[-423.886871,4.881502,-417.3825],
+      "rotation":[0.0,58.8769,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fwq4mwdj9"
     },
@@ -9792,16 +10035,16 @@
       "params": {
         "station": "kinkora"
       },
-      "position":[7344.336,41.9682732,7774.197],
-      "rotation":[0.0,339.565,0.0],
+      "position":[7335.55469,41.9682732,7778.23926],
+      "rotation":[0.0,294.719,0.0],
       "scale":[3.0,3.0,3.0],
       "folder": "Fwq4mze2d"
     },
     "kinkora-station": {
       "kind": "Prop",
       "identifier": "beigecomputer/emerald-station",
-      "position":[7340.666,39.53973,7777.34],
-      "rotation":[0.0,300.1875,0.0],
+      "position":[7332.162,39.53973,7782.28662],
+      "rotation":[0.0,296.0104,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fwq4mze2d"
     },
@@ -10780,8 +11023,8 @@
     "prop-183": {
       "kind": "Prop",
       "identifier": "rr/freight-house-general",
-      "position":[7297.31,40.2264137,7709.415],
-      "rotation":[0.0,208.9245,0.0],
+      "position":[7296.09961,40.2264137,7710.02051],
+      "rotation":[0.0,206.5766,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fwq4mze2d"
     },
@@ -10923,6 +11166,27 @@
       "scale":[1.0,1.0,1.0],
       "folder": "Fwq4mze2d"
     },
+    "prop-198": {
+      "kind": "Prop",
+      "identifier": "rr/ela-agra",
+      "styles": {
+        ".siding": {
+          "color": "#511C1C"
+        }
+      },
+      "position":[7421.8584,38.9747849,7957.477],
+      "rotation":[0.0,302.0946,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mze2d"
+    },
+    "prop-199": {
+      "kind": "Prop",
+      "identifier": "rr/oil-supply-house",
+      "position":[7448.50635,38.8813057,7996.305],
+      "rotation":[0.0,213.7842,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mze2d"
+    },
     "prop-2": {
       "kind": "Prop",
       "identifier": "rr/engine-supply-house",
@@ -10937,6 +11201,46 @@
       "rotation":[0.0,4.4888,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "F6kn5b1j9"
+    },
+    "prop-200": {
+      "kind": "Prop",
+      "identifier": "beigecomputer/cmhc-47-18red",
+      "position":[7347.974,41.07958,7893.55],
+      "rotation":[0.0,111.6772,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mze2d"
+    },
+    "prop-201": {
+      "kind": "Prop",
+      "identifier": "rr/freight-house-general",
+      "position":[20758.9473,91.2634659,11859.9688],
+      "rotation":[0.0,259.4796,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "F6kn50wry"
+    },
+    "prop-202": {
+      "kind": "Prop",
+      "identifier": "rr/bungalow-01",
+      "position":[17782.1016,58.73019,12511.3242],
+      "rotation":[0.0,273.0058,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "F6kn54xd7"
+    },
+    "prop-203": {
+      "kind": "Prop",
+      "identifier": "rr/1860s-farm-house",
+      "styles": {
+        ".siding": {
+          "color": "#FFFFFF"
+        },
+        ".roof": {
+          "color": "#2C1F1F"
+        }
+      },
+      "position":[17870.8965,57.3843,12520.6543],
+      "rotation":[0.0,125.0139,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "F6kn54xd7"
     },
     "prop-21": {
       "kind": "Prop",
@@ -14837,6 +15141,80 @@
         "capFalloffEnd": 10.0
       },
       "position":[7262.186,43.0641479,7859.04541],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fwq4mze2d"
+    },
+    "road-45": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              0.0,
+              -0.5935898,
+              -23.64502
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              25.14502,
+              0.488700867,
+              70.3916
+            ],
+            "rotation": [
+              0.0,
+              32.1809464,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              58.92871,
+              -0.8257332,
+              124.0791
+            ],
+            "rotation": [
+              0.0,
+              32.1809464,
+              0.0
+            ]
+          },
+          "y": {
+            "position": [
+              74.83203,
+              -1.21947861,
+              140.118164
+            ],
+            "rotation": [
+              0.0,
+              32.1809464,
+              0.0
+            ]
+          },
+          "z": {
+            "position": [
+              93.0698242,
+              -1.3851738,
+              169.100586
+            ],
+            "rotation": [
+              0.0,
+              32.1809464,
+              0.0
+            ]
+          }
+        },
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[7358.13037,40.4597168,7847.91553],
       "rotation":[0.0,0.0,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fwq4mze2d"
