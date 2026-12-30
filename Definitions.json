@@ -6,7 +6,7 @@
         "name": "beigecomputer/mv-abegweit",
         "description": "A new item",
         "tags": [],
-        "credits": ""
+        "credits": "coneypylon"
       },
       "definition": {
         "kind": "Prop",
@@ -21,7 +21,7 @@
         "name": "beigecomputer/ferry-dock",
         "description": "Ferry Dock based on PEI's old Borden dock",
         "tags": [],
-        "credits": ""
+        "credits": "coneypylon"
       },
       "definition": {
         "kind": "Prop",
@@ -34,9 +34,9 @@
       "identifier": "beigecomputer/pei",
       "metadata": {
         "name": "beigecomputer/pei",
-        "description": "A new item",
+        "description": "A map of PEI, aimed at being ~80% accurate.",
         "tags": [],
-        "credits": ""
+        "credits": "coneypylon"
       },
       "definition": {
         "kind": "Map",
@@ -44,6 +44,7 @@
         "terrainTileSets": [
           "beigecomputer/peitest-terrain"
         ],
+        "attribution": "Based on GeoPEI airphoto references.",
         "components": {}
       }
     },
@@ -53,7 +54,7 @@
         "name": "PEI Test Terrain",
         "description": "Elevation tiles fetched from Mapterhorn.",
         "tags": [],
-        "credits": ""
+        "credits": "coneypylon"
       },
       "definition": {
         "kind": "TerrainTileSet",
@@ -67,7 +68,7 @@
         "name": "beigecomputer/oiltank",
         "description": "Oil Tank (30m, white)",
         "tags": [],
-        "credits": ""
+        "credits": "coneypylon"
       },
       "definition": {
         "kind": "Prop",
@@ -82,7 +83,7 @@
         "name": "beigecomputer/oiltank8m",
         "description": "Oil Tank (8m, white)",
         "tags": [],
-        "credits": ""
+        "credits": "coneypylon"
       },
       "definition": {
         "kind": "Prop",
@@ -97,7 +98,7 @@
         "name": "beigecomputer/oiltank8mdark",
         "description": "Oil Tank (8m, dark)",
         "tags": [],
-        "credits": ""
+        "credits": "coneypylon"
       },
       "definition": {
         "kind": "Prop",
@@ -112,7 +113,7 @@
         "name": "beigecomputer/cmhc-47-18-mirrored-yellow",
         "description": "CMHC Plan 47-18 (Yellow, Mirrored)",
         "tags": [],
-        "credits": ""
+        "credits": "coneypylon"
       },
       "definition": {
         "kind": "Prop",
@@ -127,7 +128,7 @@
         "name": "beigecomputer/cmhc-47-18yellow",
         "description": "CMHC 47-18 (Yellow)",
         "tags": [],
-        "credits": ""
+        "credits": "coneypylon"
       },
       "definition": {
         "kind": "Prop",
@@ -142,7 +143,7 @@
         "name": "beigecomputer/cmhc-47-18blue",
         "description": "CMHC 47-18 (Blue)",
         "tags": [],
-        "credits": ""
+        "credits": "coneypylon"
       },
       "definition": {
         "kind": "Prop",
@@ -157,7 +158,7 @@
         "name": "beigecomputer/cmhc-47-18red",
         "description": "CMHC 47-18 (Red)",
         "tags": [],
-        "credits": ""
+        "credits": "coneypylon"
       },
       "definition": {
         "kind": "Prop",
@@ -172,7 +173,7 @@
         "name": "beigecomputer/cmhc-47-18grey",
         "description": "CMHC-47-18 (Grey)",
         "tags": [],
-        "credits": ""
+        "credits": "coneypylon"
       },
       "definition": {
         "kind": "Prop",
@@ -187,7 +188,7 @@
         "name": "beigecomputer/cmhc-47-fishing-yellow",
         "description": "Maritime House (Yellow)",
         "tags": [],
-        "credits": ""
+        "credits": "coneypylon"
       },
       "definition": {
         "kind": "Prop",
@@ -202,7 +203,7 @@
         "name": "beigecomputer/emerald-station",
         "description": "Emerald Station",
         "tags": [],
-        "credits": ""
+        "credits": "coneypylon"
       },
       "definition": {
         "kind": "Prop",

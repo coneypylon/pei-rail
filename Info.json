@@ -2,8 +2,8 @@
   "identifier": "beigecomputer/pei-rail",
   "name": "Prince Edward Island",
   "author": "coneypylon",
-  "version": "0.0.1",
-  "url": "",
+  "version": "0.1.1",
+  "url": "https://www.nexusmods.com/railroader/mods/2809",
   "description": "An 80% accurate rendition of PEI rail operations in the transition era.",
   "license": "CC BY-SA",
   "dependencies": {
